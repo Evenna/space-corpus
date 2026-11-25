@@ -1,0 +1,4 @@
+*.log
+raw/
+*.py
+_tmp_*

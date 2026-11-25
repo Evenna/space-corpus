@@ -1,0 +1,1758 @@
+[
+ {
+  "id": "IE-101",
+  "name": "人工重力旋臂舱",
+  "tag": "结构",
+  "desc": "让居住舱绕轴旋转，用离心力模拟部分重力，代价是转角差和科氏力带来的眩晕。",
+  "kw": [
+   "离心",
+   "模拟重力",
+   "眩晕"
+  ],
+  "imgq": "rotating space station concept artificial gravity",
+  "src": "nasa",
+  "img": "img/IE-101.jpg",
+  "img_credit": "Space Station",
+  "img_src": "NASA",
+  "img_size": "900x627",
+  "bq": null
+ },
+ {
+  "id": "IE-102",
+  "name": "充气式柔性舱",
+  "tag": "结构",
+  "desc": "发射时折叠、入轨后充气展开，用柔软多层壳体换取数倍于刚性舱的居住体积。",
+  "kw": [
+   "折叠",
+   "展开",
+   "大空间"
+  ],
+  "imgq": "BEAM expandable module space station",
+  "src": "nasa",
+  "img": "img/IE-102.jpg",
+  "img_credit": "BEAM Ingress",
+  "img_src": "NASA",
+  "img_size": "900x599",
+  "bq": null
+ },
+ {
+  "id": "IE-103",
+  "name": "月壤烧结屏蔽层",
+  "tag": "材料",
+  "desc": "把当地土壤烧结成砖或直接覆盖在舱体外，用质量换辐射与温差防护，不必从地球运。",
+  "kw": [
+   "就地取材",
+   "覆盖",
+   "防辐射"
+  ],
+  "imgq": "lunar regolith 3D printed habitat concept",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-103.jpg",
+  "img_size": "900x599",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-104",
+  "name": "富氢聚乙烯屏蔽",
+  "tag": "材料",
+  "desc": "含氢量高的聚合物对宇宙射线更有效，比同重量铝板挡下更多次级粒子。",
+  "kw": [
+   "含氢",
+   "轻量",
+   "屏蔽"
+  ],
+  "imgq": "radiation shielding material spacecraft concept",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-104.jpg",
+  "img_size": "900x599",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-105",
+  "name": "主动磁屏蔽",
+  "tag": "物理",
+  "desc": "用超导线圈在舱外撑起磁场，把带电粒子推开，理论上比堆质量更轻。",
+  "kw": [
+   "磁场",
+   "偏转",
+   "超导"
+  ],
+  "imgq": "magnetic field plasma spacecraft concept",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-105.jpg",
+  "img_size": "900x1196",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-106",
+  "name": "惠普尔防护盾",
+  "tag": "结构",
+  "desc": "外层薄板先撞碎碎片，内层再拦住碎片云，用间隔换防护效率。",
+  "kw": [
+   "撞击",
+   "分层",
+   "碎片"
+  ],
+  "imgq": "micrometeoroid shield spacecraft impact test",
+  "src": "nasa",
+  "img": "img/IE-106.jpg",
+  "img_credit": "Space Shuttle Projects",
+  "img_src": "NASA",
+  "img_size": "900x868",
+  "bq": null
+ },
+ {
+  "id": "IE-107",
+  "name": "双壁压力舱冗余",
+  "tag": "结构",
+  "desc": "内外两层壳体加中间检测层，一处泄漏不至于让整舱失压。",
+  "kw": [
+   "冗余",
+   "失压",
+   "安全"
+  ],
+  "imgq": "spacecraft pressure hull structure",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-107.jpg",
+  "img_size": "900x599",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-108",
+  "name": "低压氮氧混合气",
+  "tag": "生命支持",
+  "desc": "舱内常采用低于一个大气压的氮氧混合，既减轻壳体压力又保留防火余量。",
+  "kw": [
+   "气压",
+   "配比",
+   "防火"
+  ],
+  "imgq": "space station cabin air atmosphere",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-108.jpg",
+  "img_size": "900x562",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-109",
+  "name": "二氧化碳去除",
+  "tag": "生命支持",
+  "desc": "用胺洗涤或萨巴蒂尔反应把呼出的二氧化碳抓住，再变回水和甲烷。",
+  "kw": [
+   "CO2",
+   "净化",
+   "循环"
+  ],
+  "imgq": "ISS carbon dioxide removal system rack",
+  "src": "nasa",
+  "img": "img/IE-109.jpg",
+  "img_credit": "International Space Station (ISS)",
+  "img_src": "NASA",
+  "img_size": "573x900",
+  "bq": null
+ },
+ {
+  "id": "IE-110",
+  "name": "电解制氧",
+  "tag": "生命支持",
+  "desc": "把水通电拆成氧和氢，氧给人呼吸，氢留给后续反应或排掉。",
+  "kw": [
+   "制氧",
+   "电解",
+   "水"
+  ],
+  "imgq": "oxygen generation system electrolysis space",
+  "src": "nasa",
+  "img": "img/IE-110.jpg",
+  "img_credit": "International Space Station (ISS)",
+  "img_src": "NASA",
+  "img_size": "573x900",
+  "bq": null
+ },
+ {
+  "id": "IE-111",
+  "name": "尿液蒸馏回收",
+  "tag": "资源",
+  "desc": "尿液经蒸馏、过滤、催化氧化重新变成可饮用水，一桶水能循环很多遍。",
+  "kw": [
+   "闭环",
+   "回收",
+   "水"
+  ],
+  "imgq": "water recovery system ISS urine processor",
+  "src": "nasa",
+  "img": "img/IE-111.jpg",
+  "img_credit": "International Space Station (ISS)",
+  "img_src": "NASA",
+  "img_size": "900x598",
+  "bq": null
+ },
+ {
+  "id": "IE-112",
+  "name": "冷凝水回收",
+  "tag": "资源",
+  "desc": "舱内湿气和汗液凝成的冷凝水也要收集处理，它其实是最大的一股水源。",
+  "kw": [
+   "湿度",
+   "收集",
+   "循环"
+  ],
+  "imgq": "condensate water collection spacecraft",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-112.jpg",
+  "img_size": "900x1069",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-113",
+  "name": "再生燃料电池",
+  "tag": "能源",
+  "desc": "有阳光时电解水存氢氧，没阳光时让它们重新反应发电，等于把光存起来。",
+  "kw": [
+   "储能",
+   "氢氧",
+   "长夜"
+  ],
+  "imgq": "regenerative fuel cell hydrogen oxygen test",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-113.jpg",
+  "img_size": "900x720",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-114",
+  "name": "可展开太阳能阵列",
+  "tag": "能源",
+  "desc": "柔性薄膜电池卷起来发射，展开后面积是舱体的数倍，功率随面积走。",
+  "kw": [
+   "柔性",
+   "展开",
+   "发电"
+  ],
+  "imgq": "ROSA solar array wings ISS",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-114.jpg",
+  "img_size": "900x599",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-115",
+  "name": "小型核裂变电源",
+  "tag": "能源",
+  "desc": "Kilopower 一类的小堆能连续供电十年，不依赖阳光，适合长夜与极区。",
+  "kw": [
+   "核电",
+   "长夜",
+   "稳定"
+  ],
+  "imgq": "Kilopower nuclear reactor test",
+  "src": "nasa",
+  "bq": "小型核反应堆 装置",
+  "img": "img/IE-115.jpg",
+  "img_credit": "布米普特拉北京投资基金管理有限公司:黄仁勋预言小型核反应堆将兴起 · www.sohu.com",
+  "img_src": "web",
+  "img_size": "1100x617"
+ },
+ {
+  "id": "IE-116",
+  "name": "无线能量传输",
+  "tag": "能源",
+  "desc": "用微波或激光把电从一处送到另一处，省掉跨地形的电缆。",
+  "kw": [
+   "无线",
+   "输电",
+   "跨区"
+  ],
+  "imgq": "laser power beaming demonstration",
+  "src": "nasa",
+  "img": "img/IE-116.jpg",
+  "img_credit": "With a laser beam centered on its solar panel, a model aircraft is checked out by technici",
+  "img_src": "NASA",
+  "img_size": "900x720",
+  "bq": null
+ },
+ {
+  "id": "IE-117",
+  "name": "地月通信延迟",
+  "tag": "通信",
+  "desc": "单程约 1.3 秒，来回 2.6 秒，任何实时对话都会带上明显的等待感。",
+  "kw": [
+   "延迟",
+   "等待",
+   "实时性"
+  ],
+  "imgq": "deep space network antenna communication",
+  "src": "nasa",
+  "img": "img/IE-117.jpg",
+  "img_credit": "Old Elevation Bearings",
+  "img_src": "NASA",
+  "img_size": "900x675",
+  "bq": null
+ },
+ {
+  "id": "IE-118",
+  "name": "激光通信终端",
+  "tag": "通信",
+  "desc": "用极细的激光束取代无线电，带宽高得多，但必须精确对准接收端。",
+  "kw": [
+   "激光",
+   "高带宽",
+   "对准"
+  ],
+  "imgq": "laser communication relay demonstration",
+  "src": "nasa",
+  "img": "img/IE-118.jpg",
+  "img_credit": "ILLUMA-T Investigation Preflight Imagery",
+  "img_src": "NASA",
+  "img_size": "900x506",
+  "bq": null
+ },
+ {
+  "id": "IE-119",
+  "name": "中继卫星链路",
+  "tag": "通信",
+  "desc": "月球背面、坑壁背面都无法直视地球，必须靠中继接力转发。",
+  "kw": [
+   "中继",
+   "遮挡",
+   "接力"
+  ],
+  "imgq": "relay satellite orbiting moon",
+  "src": "nasa",
+  "img": "img/IE-119.jpg",
+  "img_credit": "Farside Seismic Suite Before Testing at JPL",
+  "img_src": "NASA",
+  "img_size": "900x557",
+  "bq": null
+ },
+ {
+  "id": "IE-120",
+  "name": "月面卫星导航",
+  "tag": "通信",
+  "desc": "LuGRE 已实现月面接收地球 GNSS 信号定位，但只覆盖特定区域。",
+  "kw": [
+   "定位",
+   "导航",
+   "GNSS"
+  ],
+  "imgq": "lunar GNSS receiver LuGRE navigation",
+  "src": "nasa",
+  "bq": "卫星导航 接收机",
+  "img": "img/IE-120.jpg",
+  "img_credit": "高精度测地型接收机检测机构,卫星导航接收装置定位精度测试 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x734"
+ },
+ {
+  "id": "IE-121",
+  "name": "舱内物品追踪",
+  "tag": "运营",
+  "desc": "失重里东西不会留在原处，靠标签和视觉登记才能知道工具去了哪。",
+  "kw": [
+   "盘点",
+   "标签",
+   "失物"
+  ],
+  "imgq": "ISS stowage inventory tracking RFID",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-121.jpg",
+  "img_size": "900x598",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-122",
+  "name": "气闸与预呼吸",
+  "tag": "舱外",
+  "desc": "出舱前要在低压下预呼吸排氮，否则体液里的氮气会形成气泡。",
+  "kw": [
+   "出舱",
+   "排氮",
+   "流程"
+  ],
+  "imgq": "airlock spacewalk preparation",
+  "src": "nasa",
+  "img": "img/IE-122.jpg",
+  "img_credit": "iss063e030831",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "IE-123",
+  "name": "舱外服生命保障",
+  "tag": "舱外",
+  "desc": "背包里的氧、水、二氧化碳去除和温控，让一件衣服变成独立小舱。",
+  "kw": [
+   "PLSS",
+   "背包",
+   "独立"
+  ],
+  "imgq": "spacesuit PLSS backpack EVA",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-123.jpg",
+  "img_size": "900x703",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-124",
+  "name": "毛细与表面张力",
+  "tag": "物理",
+  "desc": "没有重力时液体不会往下流，全靠表面张力和毛细结构决定它去哪。",
+  "kw": [
+   "流体",
+   "毛细",
+   "无重力"
+  ],
+  "imgq": "fluid physics capillary experiment space station",
+  "src": "nasa",
+  "img": "img/IE-124.jpg",
+  "img_credit": "Hopkins during CFE-2 Experiment",
+  "img_src": "NASA",
+  "img_size": "900x598",
+  "bq": null
+ },
+ {
+  "id": "IE-125",
+  "name": "表面张力容器",
+  "tag": "物理",
+  "desc": "开口杯里的水在失重下会爬出来，容器必须靠形状和封闭把液体关住。",
+  "kw": [
+   "容器",
+   "封闭",
+   "爬壁"
+  ],
+  "imgq": "fluids experiment container microgravity",
+  "src": "nasa",
+  "img": "img/IE-125.jpg",
+  "img_credit": "Hopkins during CFE-2 Experiment",
+  "img_src": "NASA",
+  "img_size": "900x598",
+  "bq": null
+ },
+ {
+  "id": "IE-126",
+  "name": "泵驱流体热控回路",
+  "tag": "热控",
+  "desc": "用泵把冷却液送到各个发热点再送到散热器，是舱内看不见的血液循环。",
+  "kw": [
+   "冷却",
+   "回路",
+   "循环"
+  ],
+  "imgq": "ISS thermal control system fluid loop",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-126.jpg",
+  "img_size": "900x612",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-127",
+  "name": "大面积散热器",
+  "tag": "热控",
+  "desc": "真空中只能靠辐射散热，热量要摊到很大面积上才散得掉。",
+  "kw": [
+   "辐射",
+   "散热",
+   "面积"
+  ],
+  "imgq": "space station radiator panels",
+  "src": "nasa",
+  "img": "img/IE-127.jpg",
+  "img_credit": "GRC-2000-C-00287",
+  "img_src": "NASA",
+  "img_size": "900x720",
+  "bq": null
+ },
+ {
+  "id": "IE-128",
+  "name": "多层隔热毡",
+  "tag": "热控",
+  "desc": "几十层镀铝薄膜交替叠加，把辐射传热路径一层层切断。",
+  "kw": [
+   "MLI",
+   "隔热",
+   "镀铝"
+  ],
+  "imgq": "multilayer insulation blanket spacecraft gold",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-128.jpg",
+  "img_size": "900x900",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-129",
+  "name": "相变恒温材料",
+  "tag": "热控",
+  "desc": "用石蜡或水盐在熔点附近吸放热，让舱内温度不跟着外环境跳。",
+  "kw": [
+   "相变",
+   "恒温",
+   "缓冲"
+  ],
+  "imgq": "phase change material thermal test",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-129.jpg",
+  "img_size": "900x720",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-130",
+  "name": "微重力燃烧",
+  "tag": "物理",
+  "desc": "没有热对流，火焰变成小球，烧得更慢也可能更不完全，火灾规律完全不同。",
+  "kw": [
+   "火焰",
+   "对流",
+   "火灾"
+  ],
+  "imgq": "flame in microgravity combustion experiment",
+  "src": "nasa",
+  "img": "img/IE-130.jpg",
+  "img_credit": "Advanced Combustion via Microgravity Experiments, ACME chamber insert",
+  "img_src": "NASA",
+  "img_size": "900x675",
+  "bq": null
+ },
+ {
+  "id": "IE-131",
+  "name": "舱内火灾探测",
+  "tag": "安全",
+  "desc": "靠烟雾颗粒、气压变化和红外同时判断，误报一次就可能让整个行程中断。",
+  "kw": [
+   "烟雾",
+   "误报",
+   "应急"
+  ],
+  "imgq": "fire detection experiment spacecraft smoke",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-131.jpg",
+  "img_size": "900x597",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-132",
+  "name": "睡眠束缚系统",
+  "tag": "体验",
+  "desc": "失重里人不会躺下，只能钻进固定在壁上的睡袋，像被包起来的一只茧。",
+  "kw": [
+   "睡袋",
+   "固定",
+   "茧"
+  ],
+  "imgq": "astronaut sleeping bag wall ISS",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-132.jpg",
+  "img_size": "851x1279",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-133",
+  "name": "90分钟昼夜循环",
+  "tag": "生理",
+  "desc": "近地轨道每 90 分钟绕地球一圈，一天里要经历十六次日出日落。",
+  "kw": [
+   "节律",
+   "日出",
+   "紊乱"
+  ],
+  "imgq": "sunrise from orbit ISS terminator",
+  "src": "nasa",
+  "img": "img/IE-133.jpg",
+  "img_credit": "Earth Observations",
+  "img_src": "NASA",
+  "img_size": "900x615",
+  "bq": null
+ },
+ {
+  "id": "IE-134",
+  "name": "节律照明系统",
+  "tag": "生理",
+  "desc": "用可变色温和亮度的 LED 模拟晨昏，把错乱的身体时钟慢慢拉回来。",
+  "kw": [
+   "光疗",
+   "色温",
+   "睡眠"
+  ],
+  "imgq": "circadian lighting experiment space station",
+  "src": "nasa",
+  "img": "img/IE-134.jpg",
+  "img_credit": "Parmitano in Japanese Experiment Module (JEM)",
+  "img_src": "NASA",
+  "img_size": "598x900",
+  "bq": null
+ },
+ {
+  "id": "IE-135",
+  "name": "风机噪音底噪",
+  "tag": "环境",
+  "desc": "通风风机和泵不停运转，舱内背景噪音常在 60 分贝以上，安静成了奢侈品。",
+  "kw": [
+   "噪音",
+   "底噪",
+   "安静"
+  ],
+  "imgq": "space station internal noise ventilation",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-135.jpg",
+  "img_size": "900x615",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-136",
+  "name": "痕量气体污染",
+  "tag": "环境",
+  "desc": "塑料 和人体散发的微量有机物会累积，必须靠活性炭和催化氧化清掉。",
+  "kw": [
+   "气味",
+   "挥发",
+   "净化"
+  ],
+  "imgq": "trace contaminant control spacecraft air",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-136.jpg",
+  "img_size": "900x612",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-137",
+  "name": "舱内微生物群落",
+  "tag": "卫生",
+  "desc": "密闭舱里的细菌和真菌会形成自己的一套生态，甚至侵蚀线路与密封圈。",
+  "kw": [
+   "微生物",
+   "菌群",
+   "卫生"
+  ],
+  "imgq": "microbial sampling space station surfaces",
+  "src": "nasa",
+  "img": "img/IE-137.jpg",
+  "img_credit": "iss065e154975",
+  "img_src": "NASA",
+  "img_size": "600x900",
+  "bq": null
+ },
+ {
+  "id": "IE-138",
+  "name": "抗菌自清洁涂层",
+  "tag": "卫生",
+  "desc": "用银离子或光催化让表面自己抑制细菌，减少擦拭次数和水消耗。",
+  "kw": [
+   "抗菌",
+   "涂层",
+   "免洗"
+  ],
+  "imgq": "antimicrobial coating surface test",
+  "src": "nasa",
+  "bq": "抗菌 涂层 表面",
+  "img": "img/IE-138.jpg",
+  "img_credit": "医疗抗菌板表面涂层经过特殊处理,具有良好的耐磨和耐水性能,即使在潮 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1466"
+ },
+ {
+  "id": "IE-139",
+  "name": "月尘防护",
+  "tag": "材料",
+  "desc": "带电的尖锐细粉会磨穿织物、堵住密封、被吸进肺里，是最被低估的敌人。",
+  "kw": [
+   "月尘",
+   "磨损",
+   "密封"
+  ],
+  "imgq": "lunar dust mitigation spacesuit test",
+  "src": "nasa",
+  "img": "img/IE-139.jpg",
+  "img_credit": "EDS Solar White Coating",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "IE-140",
+  "name": "静电吸附除尘",
+  "tag": "物理",
+  "desc": "月尘带电，可以用电场主动把颗粒从表面赶走，而不是用水冲。",
+  "kw": [
+   "静电",
+   "除尘",
+   "电场"
+  ],
+  "imgq": "electrodynamic dust shield lunar",
+  "src": "nasa",
+  "img": "img/IE-140.jpg",
+  "img_credit": "Electrodynamic Dust Shield",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "IE-141",
+  "name": "水培与气培种植",
+  "tag": "食品",
+  "desc": "无土栽培把营养直接送到根部，用水量是土培的零头，适合闭环。",
+  "kw": [
+   "无土",
+   "种植",
+   "循环"
+  ],
+  "imgq": "hydroponic plant growth chamber ISS",
+  "src": "nasa",
+  "img": "img/IE-141.jpg",
+  "img_credit": "iss064e030275",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "IE-142",
+  "name": "植物光配方",
+  "tag": "食品",
+  "desc": "红蓝光比例决定叶菜的长势和口感，光照谱就是食谱的一部分。",
+  "kw": [
+   "LED",
+   "光照",
+   "配方"
+  ],
+  "imgq": "LED plant growth lighting red blue",
+  "src": "nasa",
+  "img": "img/IE-142.jpg",
+  "img_credit": "Advanced Plant Habitat",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "IE-143",
+  "name": "培养肉与细胞农业",
+  "tag": "食品",
+  "desc": "从一小块组织里长出肌肉纤维，理论上能在不养整只动物的情况下吃肉。",
+  "kw": [
+   "细胞培养",
+   "蛋白",
+   "替代"
+  ],
+  "imgq": "cultured meat cell agriculture lab",
+  "src": "nasa",
+  "bq": "培养肉 实验室",
+  "img": "img/IE-143.jpg",
+  "img_credit": "培养肉制作图像,实验室培养肉概念 · www.veer.com",
+  "img_src": "web",
+  "img_size": "1100x733"
+ },
+ {
+  "id": "IE-144",
+  "name": "3D打印食品",
+  "tag": "食品",
+  "desc": "把营养糊按程序挤成形状，能用同一批原料做出千变万化的造型与口感。",
+  "kw": [
+   "打印",
+   "造型",
+   "营养"
+  ],
+  "imgq": "3D printed food demonstration",
+  "src": "nasa",
+  "img": "img/IE-144.jpg",
+  "img_credit": "BioFabrication Facility Cleaning Syringe Install",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "IE-145",
+  "name": "冻干与复水工艺",
+  "tag": "食品",
+  "desc": "先冷冻再真空升华水分，重量降到几分之一，复水后口感接近原样。",
+  "kw": [
+   "冻干",
+   "轻量",
+   "复水"
+  ],
+  "imgq": "freeze dried food packaging astronaut",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-145.jpg",
+  "img_size": "900x675",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-146",
+  "name": "太空发酵",
+  "tag": "食品",
+  "desc": "酵母和乳酸菌在微重力下行为不同，气泡不上升，发酵结果会变。",
+  "kw": [
+   "发酵",
+   "气泡",
+   "菌"
+  ],
+  "imgq": "fermentation experiment microgravity",
+  "src": "nasa",
+  "bq": "发酵罐 实验室",
+  "img": "img/IE-146.jpg",
+  "img_credit": "实验室小型发酵罐:生物制造的\"精密反应炉\" · www.mc-bio17.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "IE-147",
+  "name": "微重力气泡问题",
+  "tag": "食品",
+  "desc": "碳酸饮料里的气不会浮上来，喝下去的气在胃里混成一大团，打嗝变成技术问题。",
+  "kw": [
+   "气泡",
+   "碳酸",
+   "打嗝"
+  ],
+  "imgq": "carbonated beverage experiment microgravity",
+  "src": "nasa",
+  "bq": "碳酸饮料 气泡",
+  "img": "img/IE-147.jpg",
+  "img_credit": "元气森林 气泡水 瓶装 碳酸饮料 芭乐青提味 480ml 15瓶_元气森林饮料 · cu.manmanbuy.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "IE-148",
+  "name": "味觉钝化",
+  "tag": "生理",
+  "desc": "体液上涌压迫鼻腔，嗅觉变迟钝，加上鼻塞，食物尝起来普遍偏淡。",
+  "kw": [
+   "味觉",
+   "鼻塞",
+   "重口味"
+  ],
+  "imgq": "astronaut tasting food space station",
+  "src": "nasa",
+  "img": "img/IE-148.jpg",
+  "img_credit": "Veg-01 Plant Harvest",
+  "img_src": "NASA",
+  "img_size": "900x599",
+  "bq": null
+ },
+ {
+  "id": "IE-149",
+  "name": "嗅觉疗愈",
+  "tag": "体验",
+  "desc": "气味直连记忆与情绪，在封闭空间里是最省地方的情绪调节工具。",
+  "kw": [
+   "香氛",
+   "记忆",
+   "情绪"
+  ],
+  "imgq": "aroma scent diffuser laboratory",
+  "src": "nasa",
+  "bq": "香氛 扩散器",
+  "img": "img/IE-149.jpg",
+  "img_credit": "木球款无火香薰扩散器香薰瓶空瓶高级酒店diy香水分装香氛扩散器 · fanyi.taobao.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "IE-150",
+  "name": "失重烹饪固定",
+  "tag": "食品",
+  "desc": "锅、勺、食材都会飘走，做饭前得先把所有东西都固定住。",
+  "kw": [
+   "固定",
+   "烹饪",
+   "家务"
+  ],
+  "imgq": "food preparation galley ISS",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-150.jpg",
+  "img_size": "900x604",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-151",
+  "name": "磁力餐具与吸附",
+  "tag": "体验",
+  "desc": "刀叉靠磁铁吸在托盘上，杯底带粘扣，用「放不下」的方式重建餐桌秩序。",
+  "kw": [
+   "磁吸",
+   "餐具",
+   "秩序"
+  ],
+  "imgq": "utensils magnets space food tray",
+  "src": "nasa",
+  "bq": "宇航员 用餐 托盘",
+  "img": "img/IE-151.jpg",
+  "img_credit": "今天你开心了嘛,宇航员陪你吃饭泰酷啦 · m.dianping.com",
+  "img_src": "web",
+  "img_size": "1100x1466"
+ },
+ {
+  "id": "IE-152",
+  "name": "舱内洗衣机",
+  "tag": "卫生",
+  "desc": "水太贵、衣服不能晾，只好靠少洗、耐脏面料和真空蒸汽清洁。",
+  "kw": [
+   "洗衣",
+   "节水",
+   "面料"
+  ],
+  "imgq": "spacesuit clothing cleaning laundry space",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-152.jpg",
+  "img_size": "900x1169",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-153",
+  "name": "真空厕所固液分离",
+  "tag": "卫生",
+  "desc": "靠气流代替重力把污物带走，然后把水和固体分开处理。",
+  "kw": [
+   "真空",
+   "分离",
+   "厕所"
+  ],
+  "imgq": "space toilet vacuum system ISS",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-153.jpg",
+  "img_size": "900x599",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-154",
+  "name": "废弃物压缩处理",
+  "tag": "资源",
+  "desc": "垃圾不能乱扔也不能囤太多，要压缩、干燥、封存，甚至做成屏蔽砖。",
+  "kw": [
+   "垃圾",
+   "压缩",
+   "封存"
+  ],
+  "imgq": "waste disposal compaction space station",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-154.jpg",
+  "img_size": "900x720",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-155",
+  "name": "月壤提氧",
+  "tag": "资源",
+  "desc": "用高温电解或氢还原从月壤的氧化物里把氧抢出来，等于就地建一座矿山。",
+  "kw": [
+   "提氧",
+   "ISRU",
+   "高温"
+  ],
+  "imgq": "oxygen extraction lunar regolith ISRU",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-155.jpg",
+  "img_size": "853x1280",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-156",
+  "name": "月壤烧结建材",
+  "tag": "材料",
+  "desc": "把土烧成砖或熔成块，用作道路、护墙和防护层，减少地球货运量。",
+  "kw": [
+   "烧结",
+   "建材",
+   "就地"
+  ],
+  "imgq": "lunar regolith sintering brick",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-156.jpg",
+  "img_size": "900x599",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-157",
+  "name": "极区水冰开采",
+  "tag": "资源",
+  "desc": "永久阴影坑底的冰是燃料、饮水和氧的源头，但开采要在极寒和黑暗里进行。",
+  "kw": [
+   "水冰",
+   "极区",
+   "开采"
+  ],
+  "imgq": "lunar water ice permanently shadowed region",
+  "src": "nasa",
+  "img": "img/IE-157.jpg",
+  "img_credit": "KSC-2009-2161",
+  "img_src": "NASA",
+  "img_size": "602x900",
+  "bq": null
+ },
+ {
+  "id": "IE-158",
+  "name": "电解水制氢氧",
+  "tag": "能源",
+  "desc": "水既是生命线也是燃料库，一份水可以拆成呼吸的氧和燃烧的氢。",
+  "kw": [
+   "氢氧",
+   "燃料",
+   "水"
+  ],
+  "imgq": "hydrogen oxygen electrolysis propellant production",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-158.jpg",
+  "img_size": "900x720",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-159",
+  "name": "太空增材制造",
+  "tag": "制造",
+  "desc": "缺零件时打印一个，而不是等下一班货运飞船，链条从数月缩到数小时。",
+  "kw": [
+   "3D打印",
+   "备件",
+   "自立"
+  ],
+  "imgq": "3D printer ISS additive manufacturing",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-159.jpg",
+  "img_size": "900x762",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-160",
+  "name": "材料再生循环",
+  "tag": "制造",
+  "desc": "把废弃塑料重新熔成丝再打印，让垃圾变成原料库。",
+  "kw": [
+   "回收",
+   "再生",
+   "塑料"
+  ],
+  "imgq": "plastic recycling filament 3D printing space",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-160.jpg",
+  "img_size": "900x599",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-161",
+  "name": "肌肉骨骼流失",
+  "tag": "医疗",
+  "desc": "不用力就会掉肌肉和骨密度，每月骨量流失可以接近绝经妇女一年的量。",
+  "kw": [
+   "骨流失",
+   "萎缩",
+   "训练"
+  ],
+  "imgq": "muscle loss microgravity research",
+  "src": "nasa",
+  "img": "img/IE-161.jpg",
+  "img_credit": "Cardinal Muscle: jsc2021e031155",
+  "img_src": "NASA",
+  "img_size": "900x795",
+  "bq": null
+ },
+ {
+  "id": "IE-162",
+  "name": "抗阻训练装置",
+  "tag": "医疗",
+  "desc": "用真空缸或飞轮代替配重，在失重里造出可控的阻力。",
+  "kw": [
+   "抗阻",
+   "飞轮",
+   "锻炼"
+  ],
+  "imgq": "ARED exercise device ISS treadmill",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-162.jpg",
+  "img_size": "850x1280",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-163",
+  "name": "体液头向转移",
+  "tag": "医疗",
+  "desc": "血液往上跑，脸变圆、腿变细，颅内压升高还影响视力。",
+  "kw": [
+   "体液",
+   "面肿",
+   "视压"
+  ],
+  "imgq": "fluid shift puffy face astronaut",
+  "src": "nasa",
+  "img": "img/IE-163.jpg",
+  "img_credit": "Spacelab",
+  "img_src": "NASA",
+  "img_size": "900x603",
+  "bq": null
+ },
+ {
+  "id": "IE-164",
+  "name": "太空眼科风险",
+  "tag": "医疗",
+  "desc": "长期飞行中部分人出现视盘水肿和屈光改变，可能不可逆。",
+  "kw": [
+   "视力",
+   "眼底",
+   "不可逆"
+  ],
+  "imgq": "SANS vision changes astronaut eye exam",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-164.jpg",
+  "img_size": "900x599",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-165",
+  "name": "远程医疗自检",
+  "tag": "医疗",
+  "desc": "没有医生在场时靠超声和远程指导自己给自己做检查。",
+  "kw": [
+   "远程",
+   "超声",
+   "自助"
+  ],
+  "imgq": "ultrasound remote guidance astronaut",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-165.jpg",
+  "img_size": "900x599",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-166",
+  "name": "太空药品稳定性",
+  "tag": "医疗",
+  "desc": "辐射和温度让药物降解更快，保质期在轨道上会缩短。",
+  "kw": [
+   "药品",
+   "降解",
+   "保质"
+  ],
+  "imgq": "medications kit space station",
+  "src": "nasa",
+  "img": "img/IE-166.jpg",
+  "img_credit": "The Crew Health Care Systems rack aboard the International Space Station",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "IE-167",
+  "name": "医疗撤离窗口",
+  "tag": "医疗",
+  "desc": "真出事时得等返回舱和着陆场对上，撤离可能要以小时甚至天计。",
+  "kw": [
+   "撤离",
+   "窗口",
+   "等待"
+  ],
+  "imgq": "crew return vehicle spacecraft landing",
+  "src": "nasa",
+  "img": "img/IE-167.jpg",
+  "img_credit": "Live Coverage of SpaceX CRS-18 Launch to the International Space",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "IE-168",
+  "name": "密闭团队冲突",
+  "tag": "心理",
+  "desc": "几个人困在几十立方米里几个月，小摩擦会被放大成结构性矛盾。",
+  "kw": [
+   "冲突",
+   "团队",
+   "密闭"
+  ],
+  "imgq": "crew quarters confined habitat isolation",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-168.jpg",
+  "img_size": "878x1280",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-169",
+  "name": "虚拟舷窗",
+  "tag": "心理",
+  "desc": "没有窗的舱室用大屏实时播放舱外景象，心理效果接近真的窗。",
+  "kw": [
+   "虚拟窗",
+   "屏幕",
+   "慰藉"
+  ],
+  "imgq": "virtual window display screen habitat",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-169.jpg",
+  "img_size": "900x564",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-170",
+  "name": "园艺疗愈",
+  "tag": "心理",
+  "desc": "照料一株活植物能显著缓解隔离感，绿色是封闭空间里的情绪出口。",
+  "kw": [
+   "植物",
+   "疗愈",
+   "照顾"
+  ],
+  "imgq": "astronaut tending plants veggie ISS",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-170.jpg",
+  "img_size": "900x599",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-171",
+  "name": "仪式空间",
+  "tag": "心理",
+  "desc": "祈祷、纪念、告别都需要一个有边界的地方，哪怕只是拉上帘子的一小块。",
+  "kw": [
+   "仪式",
+   "边界",
+   "安静"
+  ],
+  "imgq": "quiet private space habitat interior",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-171.jpg",
+  "img_size": "900x675",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-172",
+  "name": "隐私与个人空间",
+  "tag": "空间",
+  "desc": "在完全共享的舱内，能独自待着本身就是最贵的配置。",
+  "kw": [
+   "隐私",
+   "独处",
+   "边界"
+  ],
+  "imgq": "crew sleeping quarters privacy ISS",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-172.jpg",
+  "img_size": "853x1280",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-173",
+  "name": "亲密关系物理约束",
+  "tag": "关系",
+  "desc": "一碰就飘开，两人必须靠束缚带或固定结构才能靠近。",
+  "kw": [
+   "亲密",
+   "束缚",
+   "漂移"
+  ],
+  "imgq": "two astronauts floating together station",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-173.jpg",
+  "img_size": "900x1272",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-174",
+  "name": "双人固定睡袋",
+  "tag": "关系",
+  "desc": "为两个人设计的束缚结构，让「一起睡」在失重里重新成为可能。",
+  "kw": [
+   "双人",
+   "固定",
+   "同眠"
+  ],
+  "imgq": "sleeping bag restraint station crew",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-174.jpg",
+  "img_size": "900x602",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-175",
+  "name": "太空婚礼条件",
+  "tag": "关系",
+  "desc": "仪式可以办，但法律归属、见证人资格和返程安排都是真问题。",
+  "kw": [
+   "婚礼",
+   "法律",
+   "见证"
+  ],
+  "imgq": "ceremony aboard space station crew",
+  "src": "nasa",
+  "img": "img/IE-175.jpg",
+  "img_credit": "KSC-2009-2930",
+  "img_src": "NASA",
+  "img_size": "900x602",
+  "bq": null
+ },
+ {
+  "id": "IE-176",
+  "name": "声景设计",
+  "tag": "环境",
+  "desc": "风机声是底色，能用掩蔽声和音乐把粗糙的底噪洗成舒服的背景。",
+  "kw": [
+   "声景",
+   "掩蔽",
+   "背景"
+  ],
+  "imgq": "audio acoustics experiment space station",
+  "src": "nasa",
+  "img": "img/IE-176.jpg",
+  "img_credit": "iss061e100877",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "IE-177",
+  "name": "无重力乐器",
+  "tag": "文化",
+  "desc": "吉他会飘走、鼓没有反作用力，乐器必须重新设计才谈得上演奏。",
+  "kw": [
+   "乐器",
+   "演奏",
+   "改造"
+  ],
+  "imgq": "musical instrument in space astronaut",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-177.jpg",
+  "img_size": "900x601",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-178",
+  "name": "低带宽直播",
+  "tag": "通信",
+  "desc": "视频要先压缩再排队，延迟和丢包让直播变成一场精心编排的等待。",
+  "kw": [
+   "带宽",
+   "压缩",
+   "延迟"
+  ],
+  "imgq": "astronaut video conference from space",
+  "src": "nasa",
+  "img": "img/IE-178.jpg",
+  "img_credit": "iss071e077886",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "IE-179",
+  "name": "观景台设计",
+  "tag": "体验",
+  "desc": "朝向地球的那一面要留出最大的视野，观景是这类旅程的核心产品。",
+  "kw": [
+   "观景",
+   "视野",
+   "地球"
+  ],
+  "imgq": "Cupola observation window earth ISS",
+  "src": "nasa",
+  "img": "img/IE-179.jpg",
+  "img_credit": "Earth Observations taken by the Expedition 39 Crew",
+  "img_src": "NASA",
+  "img_size": "900x598",
+  "bq": null
+ },
+ {
+  "id": "IE-180",
+  "name": "防辐射观景窗",
+  "tag": "材料",
+  "desc": "窗是屏蔽最薄弱的地方，要在透明度、厚度和视野之间做取舍。",
+  "kw": [
+   "窗",
+   "屏蔽",
+   "取舍"
+  ],
+  "imgq": "space station window glass thick",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-180.jpg",
+  "img_size": "900x599",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-181",
+  "name": "漂浮运动与游戏",
+  "tag": "体验",
+  "desc": "没有地板就没有上下，身体可以在三维里翻、滚、推墙借力。",
+  "kw": [
+   "漂浮",
+   "三维",
+   "玩耍"
+  ],
+  "imgq": "astronaut floating weightless module",
+  "src": "nasa",
+  "img": "img/IE-181.jpg",
+  "img_credit": "NASA astronaut Jessica Meir configures research gear inside the Microgravity Science Glove",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "IE-182",
+  "name": "失重水球",
+  "tag": "体验",
+  "desc": "水会自己聚成球，可以悬在空中，表面张力是最好的玩物。",
+  "kw": [
+   "水球",
+   "表面张力",
+   "玩"
+  ],
+  "imgq": "water sphere surface tension space",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-182.jpg",
+  "img_size": "900x599",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-183",
+  "name": "太空手作",
+  "tag": "文化",
+  "desc": "陶土不会落在转盘上，颜料会飘，手工变成一场与物理的谈判。",
+  "kw": [
+   "手作",
+   "陶艺",
+   "失控"
+  ],
+  "imgq": "craft activity materials in space",
+  "src": "nasa",
+  "img": "img/IE-183.jpg",
+  "img_credit": "Saturn Apollo Program",
+  "img_src": "NASA",
+  "img_size": "664x900",
+  "bq": null
+ },
+ {
+  "id": "IE-184",
+  "name": "低重力舞蹈",
+  "tag": "文化",
+  "desc": "动作被拉长、旋转不需要支撑，身体变成一种新的编舞素材。",
+  "kw": [
+   "舞蹈",
+   "编舞",
+   "身体"
+  ],
+  "imgq": "astronaut movement choreography microgravity",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-184.jpg",
+  "img_size": "853x1280",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-185",
+  "name": "舱内声学与语音",
+  "tag": "环境",
+  "desc": "金属舱壁反射强、混响怪，语音交互的识别率要重新标定。",
+  "kw": [
+   "混响",
+   "语音",
+   "识别"
+  ],
+  "imgq": "voice interaction spacecraft cabin",
+  "src": "nasa",
+  "bq": "语音交互 麦克风",
+  "img": "img/IE-185.jpg",
+  "img_credit": "a47语音模块:1-3米语音交互的降噪利器 - 知乎 · zhuanlan.zhihu.com",
+  "img_src": "web",
+  "img_size": "1100x618"
+ },
+ {
+  "id": "IE-186",
+  "name": "舱内数字孪生",
+  "tag": "运营",
+  "desc": "把整舱的传感数据汇成一套虚拟模型，异常在发生前就能被看见。",
+  "kw": [
+   "传感",
+   "数字孪生",
+   "预警"
+  ],
+  "imgq": "control room mission monitoring screens",
+  "src": "nasa",
+  "img": "img/IE-186.jpg",
+  "img_credit": "JSC MCC Bldg 30 personnel monitor STS-26 post landing activities",
+  "img_src": "NASA",
+  "img_size": "900x591",
+  "bq": null
+ },
+ {
+  "id": "IE-187",
+  "name": "服务机器人助手",
+  "tag": "运营",
+  "desc": "在失重里移动的机器人不靠轮子，靠推杆和吸附在舱壁上爬。",
+  "kw": [
+   "机器人",
+   "爬行",
+   "服务"
+  ],
+  "imgq": "robot assistant inside space station concept",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-187.jpg",
+  "img_size": "900x599",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-188",
+  "name": "自动清洁巡检",
+  "tag": "运营",
+  "desc": "灰尘、毛发、碎屑会飘到过滤网和风扇上，清洁是每天的必修课。",
+  "kw": [
+   "清洁",
+   "巡检",
+   "维护"
+  ],
+  "imgq": "astronaut cleaning filters space station",
+  "src": "nasa",
+  "img": "img/IE-188.jpg",
+  "img_credit": "AR system in Node 3",
+  "img_src": "NASA",
+  "img_size": "900x598",
+  "bq": null
+ },
+ {
+  "id": "IE-189",
+  "name": "客舱模块化改装",
+  "tag": "结构",
+  "desc": "同一个标准接口，可以插进睡眠模块、餐厅模块或实验室模块。",
+  "kw": [
+   "模块",
+   "接口",
+   "改装"
+  ],
+  "imgq": "modular habitat concept space",
+  "src": "nasa",
+  "bq": "模块化 太空舱 概念",
+  "img": "img/IE-189.jpg",
+  "img_credit": "终端制造企业在选型前的模块化太空舱组装生产厂家核对项_建筑_场景_ · www.sohu.com",
+  "img_src": "web",
+  "img_size": "1100x733"
+ },
+ {
+  "id": "IE-190",
+  "name": "应急避难舱",
+  "tag": "安全",
+  "desc": "辐射爆发或失压时要有一个能立刻进去、撑上几十小时的地方。",
+  "kw": [
+   "避难",
+   "辐射爆发",
+   "应急"
+  ],
+  "imgq": "storm shelter habitat space radiation",
+  "src": "nasa",
+  "bq": "避难舱 应急",
+  "img": "img/IE-190.jpg",
+  "img_credit": "新型氧烛 避难舱氧气发生装置 密闭救生舱应急生氧装置 · brtjs201505.51sole.com",
+  "img_src": "web",
+  "img_size": "1100x1466"
+ },
+ {
+  "id": "IE-191",
+  "name": "泄漏检测与封堵",
+  "tag": "安全",
+  "desc": "超声阵列听漏点，再用胶塞和补片在几分钟内堵住。",
+  "kw": [
+   "泄漏",
+   "检测",
+   "封堵"
+  ],
+  "imgq": "pressure leak detection space station",
+  "src": "nasa",
+  "img": "img/IE-191.jpg",
+  "img_credit": "Balloon Program Wraps up in Antarctica, Heading to New Zealand",
+  "img_src": "NASA",
+  "img_size": "900x467",
+  "bq": null
+ },
+ {
+  "id": "IE-192",
+  "name": "返回舱与撤离",
+  "tag": "安全",
+  "desc": "永远有一艘能立刻带人走的船，是住得安心的前提。",
+  "kw": [
+   "返回",
+   "撤离",
+   "常备"
+  ],
+  "imgq": "crew capsule docked return vehicle",
+  "src": "nasa",
+  "img": "img/IE-192.jpg",
+  "img_credit": "Space Station Freedom option A with two Soyuz ACRV capsules docked at ports",
+  "img_src": "NASA",
+  "img_size": "900x719",
+  "bq": null
+ },
+ {
+  "id": "IE-193",
+  "name": "失压演练",
+  "tag": "安全",
+  "desc": "每隔一段时间就要演习，让「关门、戴面罩、报数」变成肌肉记忆。",
+  "kw": [
+   "演练",
+   "流程",
+   "肌肉记忆"
+  ],
+  "imgq": "emergency drill crew training",
+  "src": "nasa",
+  "img": "img/IE-193.jpg",
+  "img_credit": "Emergency Egress Drill On-Board Training (OBT)",
+  "img_src": "NASA",
+  "img_size": "900x599",
+  "bq": null
+ },
+ {
+  "id": "IE-194",
+  "name": "轨道碎片规避",
+  "tag": "安全",
+  "desc": "地面预警后要点火挪开几百米，一次规避要烧掉宝贵的推进剂。",
+  "kw": [
+   "碎片",
+   "规避",
+   "机动"
+  ],
+  "imgq": "orbital debris conjunction maneuver",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-194.jpg",
+  "img_size": "900x675",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-195",
+  "name": "轨道槽位与交通",
+  "tag": "运营",
+  "desc": "轨道位置和频率都是有限资源，谁先占谁有话语权。",
+  "kw": [
+   "轨道",
+   "槽位",
+   "规则"
+  ],
+  "imgq": "satellite orbit constellation earth",
+  "src": "nasa",
+  "img": "img/IE-195.jpg",
+  "img_credit": "JEM Small Satellite Orbital Deployer #11 (J-SSOD #11) micro-satellite deployment mission",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "IE-196",
+  "name": "发射窗口",
+  "tag": "运营",
+  "desc": "想上天得等轨道面和天气同时合适，行程表由天体力学而不是旅客决定。",
+  "kw": [
+   "窗口",
+   "发射",
+   "等待"
+  ],
+  "imgq": "rocket launch night pad",
+  "src": "nasa",
+  "img": "img/IE-196.jpg",
+  "img_credit": "Mobile Launcher Move to Pad",
+  "img_src": "NASA",
+  "img_size": "600x900",
+  "bq": null
+ },
+ {
+  "id": "IE-197",
+  "name": "柔和对接与着陆",
+  "tag": "交通",
+  "desc": "最后的几米最难，任何一次硬碰都可能让整趟旅程报废。",
+  "kw": [
+   "对接",
+   "缓冲",
+   "精确"
+  ],
+  "imgq": "spacecraft docking approach",
+  "src": "nasa",
+  "img": "img/IE-197.jpg",
+  "img_credit": "The Soyuz MS-29 spacecraft approaches the International Space Station for an automated doc",
+  "img_src": "NASA",
+  "img_size": "900x505",
+  "bq": null
+ },
+ {
+  "id": "IE-198",
+  "name": "太空电梯概念",
+  "tag": "交通",
+  "desc": "从赤道伸向同步轨道的缆绳，理论上用电就能上，材料强度仍是天花板。",
+  "kw": [
+   "电梯",
+   "缆绳",
+   "概念"
+  ],
+  "imgq": "space elevator concept illustration",
+  "src": "nasa",
+  "img": "img/IE-198.jpg",
+  "img_credit": "Advanced Space Transportation Program (ASTP)",
+  "img_src": "NASA",
+  "img_size": "900x900",
+  "bq": null
+ },
+ {
+  "id": "IE-199",
+  "name": "轨道与月面摆渡",
+  "tag": "交通",
+  "desc": "住在轨道、玩在月面，中间靠摆渡船往返，每次转乘都是一次减压和再适应。",
+  "kw": [
+   "摆渡",
+   "转乘",
+   "往返"
+  ],
+  "imgq": "lunar lander ascent vehicle concept",
+  "src": "nasa",
+  "bq": null,
+  "img": "img/IE-199.jpg",
+  "img_size": "900x1125",
+  "img_credit": "NASA / Wikimedia Commons"
+ },
+ {
+  "id": "IE-200",
+  "name": "太空旅客体检",
+  "tag": "运营",
+  "desc": "前庭功能、心肺、骨密度都要筛，晕动症体质的人上去会难受好几天。",
+  "kw": [
+   "体检",
+   "筛选",
+   "晕动"
+  ],
+  "imgq": "astronaut medical fitness evaluation",
+  "src": "nasa",
+  "img": "img/IE-200.jpg",
+  "img_credit": "Skylab",
+  "img_src": "NASA",
+  "img_size": "900x635",
+  "bq": null
+ }
+]

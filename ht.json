@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "HT-101",
+  "name": "零重力可调床",
+  "tag": "家具",
+  "desc": "整床可升降倾斜，把床头抬到接近失重卧姿，本来是护理设备如今进了卧室。",
+  "kw": [
+   "可调",
+   "卧姿",
+   "护理"
+  ],
+  "imgq": "adjustable bed frame bedroom",
+  "src": "commons",
+  "bq": "电动可调床 卧室",
+  "img": "img/HT-101.jpg",
+  "img_credit": "电动储物床:空间与舒适的完美结合   探索电动储物功能床,让你的卧室 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1449"
+ },
+ {
+  "id": "HT-102",
+  "name": "胶囊旅馆舱位",
+  "tag": "住宿",
+  "desc": "一人一格的小舱，用帘子和隔板在极小的面积里造出完整私密感。",
+  "kw": [
+   "微型",
+   "私密",
+   "舱位"
+  ],
+  "imgq": "capsule hotel pods",
+  "src": "commons",
+  "bq": "胶囊旅馆 内部",
+  "img": "img/HT-102.jpg",
+  "img_credit": "胶囊旅馆内部图片免费下载-3d溜溜图库大全 · linggantu.3d66.com",
+  "img_src": "web",
+  "img_size": "500x659"
+ },
+ {
+  "id": "HT-103",
+  "name": "邮轮内舱房",
+  "tag": "住宿",
+  "desc": "没有窗的舱房靠虚拟舷窗大屏播放海景，住客的心理感受几乎不打折。",
+  "kw": [
+   "虚拟窗",
+   "内舱",
+   "海景"
+  ],
+  "imgq": "cruise ship cabin interior",
+  "src": "commons",
+  "bq": "邮轮 内舱房",
+  "img": "img/HT-103.jpg",
+  "img_credit": "邮轮内舱,海景,阳台房怎么选?9月错峰出行,差价到底值不值_房间_楼层_ · www.sohu.com",
+  "img_src": "web",
+  "img_size": "1100x825"
+ },
+ {
+  "id": "HT-104",
+  "name": "潜水艇舱室",
+  "tag": "极端环境",
+  "desc": "长期水下密闭生活，床位、储物、照明都被压到最小尺度。",
+  "kw": [
+   "密闭",
+   "窄小",
+   "水下"
+  ],
+  "imgq": "submarine interior crew quarters",
+  "src": "commons",
+  "bq": "潜水艇 舱室 内部",
+  "img": "img/HT-104.jpg",
+  "img_credit": "50名水兵只有30张床,潜水艇上艇员们如何睡觉?真是太难了.  潜艇的水 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x732"
+ },
+ {
+  "id": "HT-105",
+  "name": "南极科考站",
+  "tag": "极端环境",
+  "desc": "极夜、隔离、补给一年一两次，是地球上最接近太空的居住实验。",
+  "kw": [
+   "极夜",
+   "隔离",
+   "补给"
+  ],
+  "imgq": "Antarctic research station snow",
+  "src": "commons",
+  "bq": "南极科考站 建筑",
+  "img": "img/HT-105.jpg",
+  "img_credit": "南极科考站:长城站概况 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x672"
+ },
+ {
+  "id": "HT-106",
+  "name": "集装箱模块房",
+  "tag": "建筑",
+  "desc": "标准尺寸、可堆叠、可整体吊装，是最成熟的快速建筑语法。",
+  "kw": [
+   "模块",
+   "堆叠",
+   "快速"
+  ],
+  "imgq": "shipping container home modular",
+  "src": "commons",
+  "bq": "集装箱 模块化 建筑",
+  "img": "img/HT-106.jpg",
+  "img_credit": "集装箱建筑百科|集筑科技集装箱模块化建筑的优势有哪些? · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x731"
+ },
+ {
+  "id": "HT-107",
+  "name": "充气帐篷",
+  "tag": "建筑",
+  "desc": "靠气压撑起整个结构，重量轻、体积小、几分钟成型。",
+  "kw": [
+   "充气",
+   "轻量",
+   "快搭"
+  ],
+  "imgq": "inflatable tent structure",
+  "src": "commons",
+  "bq": "充气帐篷 露营",
+  "img": "img/HT-107.jpg",
+  "img_credit": "双房两层豪华充气帐篷露营体验,奢享自然生活! · www.bilibili.com",
+  "img_src": "web",
+  "img_size": "1100x618"
+ },
+ {
+  "id": "HT-108",
+  "name": "张拉膜结构",
+  "tag": "建筑",
+  "desc": "用钢索和膜面把大跨度空间撑起来，透明、轻、有漂浮感。",
+  "kw": [
+   "膜",
+   "张拉",
+   "大跨度"
+  ],
+  "imgq": "tensile membrane structure roof",
+  "src": "commons",
+  "bq": "张拉膜结构 建筑",
+  "img": "img/HT-108.jpg",
+  "img_credit": "张拉膜结构建筑通常由哪些部分组成  张拉膜建筑是一种代表当今建筑 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1000x666"
+ },
+ {
+  "id": "HT-109",
+  "name": "移动医院方舱",
+  "tag": "医疗",
+  "desc": "整套手术和影像装进标准箱体，几小时内在任何地方展开。",
+  "kw": [
+   "方舱",
+   "手术",
+   "展开"
+  ],
+  "imgq": "field hospital mobile unit",
+  "src": "commons",
+  "bq": "移动医院 方舱",
+  "img": "img/HT-109.jpg",
+  "img_credit": "福建省\"移动方舱医院\" 可进灾区进行医疗救援 · www.sohu.com",
+  "img_src": "web",
+  "img_size": "1100x778"
+ },
+ {
+  "id": "HT-110",
+  "name": "隔离病房负压系统",
+  "tag": "医疗",
+  "desc": "靠压差把空气锁在一个房间里，进出都要经过缓冲区。",
+  "kw": [
+   "负压",
+   "缓冲",
+   "隔离"
+  ],
+  "imgq": "negative pressure isolation room hospital",
+  "src": "commons",
+  "bq": "负压隔离病房",
+  "img": "img/HT-110.jpg",
+  "img_credit": "负压隔离病房方案 · www.foodjx.com",
+  "img_src": "web",
+  "img_size": "1000x487"
+ },
+ {
+  "id": "HT-111",
+  "name": "便携制氧机",
+  "tag": "健康",
+  "desc": "分子筛把空气里的氮滤掉，背包大小就能连续供氧。",
+  "kw": [
+   "制氧",
+   "便携",
+   "呼吸"
+  ],
+  "imgq": "portable oxygen concentrator",
+  "src": "commons",
+  "bq": "便携制氧机",
+  "img": "img/HT-111.jpg",
+  "img_credit": "氧气机家用什么牌子好?町石tinx便携制氧机实测:从台式的笨重到便携的 · zhuanlan.zhihu.com",
+  "img_src": "web",
+  "img_size": "1100x1466"
+ },
+ {
+  "id": "HT-112",
+  "name": "空气净化器",
+  "tag": "家电",
+  "desc": "HEPA 加活性炭，把颗粒物和气味一起拦下来，是密闭空间的必需品。",
+  "kw": [
+   "HEPA",
+   "净化",
+   "气味"
+  ],
+  "imgq": "air purifier home device",
+  "src": "commons",
+  "bq": "空气净化器",
+  "img": "img/HT-112.jpg",
+  "img_credit": "空气净化器选购指南:5款热门推荐 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1403"
+ },
+ {
+  "id": "HT-113",
+  "name": "空气制水机",
+  "tag": "家电",
+  "desc": "把空气里的水蒸气冷凝收集再净化，潮湿地区一天能出几十升。",
+  "kw": [
+   "冷凝",
+   "取水",
+   "无水源"
+  ],
+  "imgq": "atmospheric water generator",
+  "src": "commons",
+  "bq": "空气制水机",
+  "img": "img/HT-113.jpg",
+  "img_credit": "空气制水机海关归类与配套设备全解析 · b2b.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-114",
+  "name": "反渗透净水器",
+  "tag": "家电",
+  "desc": "半透膜把盐、细菌、重金属都挡在外面，污水也能过成饮用水。",
+  "kw": [
+   "反渗透",
+   "过滤",
+   "直饮"
+  ],
+  "imgq": "reverse osmosis water filter",
+  "src": "commons",
+  "bq": "反渗透净水器",
+  "img": "img/HT-114.jpg",
+  "img_credit": "台上式净饮一体机和厨下式ro反渗透净水器怎么选?长期使用更推荐哪款? · www.zhihu.com",
+  "img_src": "web",
+  "img_size": "1100x1466"
+ },
+ {
+  "id": "HT-115",
+  "name": "真空保温杯",
+  "tag": "日用",
+  "desc": "两层不锈钢中间抽真空，热量没有介质可传，冷热都能挂一整天。",
+  "kw": [
+   "真空",
+   "保温",
+   "恒温"
+  ],
+  "imgq": "vacuum insulated bottle",
+  "src": "commons",
+  "bq": "不锈钢保温杯",
+  "img": "img/HT-115.jpg",
+  "img_credit": "不锈钢真空水杯创意礼品不锈钢保温杯子详情1 · www.chinagoods.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-116",
+  "name": "记忆泡沫床垫",
+  "tag": "材料科技",
+  "desc": "NASA 座椅缓冲技术转化的慢回弹泡沫，按体重分配压力。",
+  "kw": [
+   "慢回弹",
+   "贴合",
+   "减压"
+  ],
+  "imgq": "memory foam mattress",
+  "src": "commons",
+  "bq": "记忆棉床垫",
+  "img": "img/HT-116.jpg",
+  "img_credit": "记忆棉床垫好还是乳胶床垫好,挑选适合自己的睡眠伴侣 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1000x667"
+ },
+ {
+  "id": "HT-117",
+  "name": "降噪耳机",
+  "tag": "家电",
+  "desc": "用反相声波抵消环境噪音，把风机和引擎声抹掉。",
+  "kw": [
+   "降噪",
+   "反相",
+   "安静"
+  ],
+  "imgq": "noise cancelling headphones",
+  "src": "commons",
+  "bq": "降噪耳机",
+  "img": "img/HT-117.jpg",
+  "img_credit": "降噪蓝牙耳机哪款好?盘点最建议入手的十款入耳式降噪耳机推荐 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x735"
+ },
+ {
+  "id": "HT-118",
+  "name": "白噪音机",
+  "tag": "家电",
+  "desc": "用稳定声场掩蔽突发噪音，让不规律的声响变得可忽略。",
+  "kw": [
+   "掩蔽",
+   "助眠",
+   "声场"
+  ],
+  "imgq": "white noise machine speaker",
+  "src": "commons",
+  "bq": "白噪音机",
+  "img": "img/HT-118.jpg",
+  "img_credit": "深圳市铭昊创纪商贸有限公司 b005方形白噪音机 b005白噪音机创意 主 · szminghaocj.1688.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-119",
+  "name": "光疗灯",
+  "tag": "健康",
+  "desc": "高照度冷白光模拟清晨，用来对抗季节性情绪低落和倒时差。",
+  "kw": [
+   "光疗",
+   "时差",
+   "情绪"
+  ],
+  "imgq": "light therapy lamp",
+  "src": "commons",
+  "bq": "光疗灯",
+  "img": "img/HT-119.jpg",
+  "img_credit": "美甲灯推荐:亮瞎眼的220w光疗灯体验 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1421"
+ },
+ {
+  "id": "HT-120",
+  "name": "智能遮光帘",
+  "tag": "家居",
+  "desc": "能按时间自动开合，用光线的节奏替人重建昼夜感。",
+  "kw": [
+   "遮光",
+   "自动",
+   "节律"
+  ],
+  "imgq": "smart blinds window automation",
+  "src": "commons",
+  "bq": "酒店 遮光窗帘",
+  "img": "img/HT-120.jpg",
+  "img_credit": "大红门窗帘 窗帘遮光窗帘电动窗帘卷帘遮光卷帘酒店台布会有桌套台尼 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x618"
+ },
+ {
+  "id": "HT-121",
+  "name": "电致变色玻璃",
+  "tag": "材料科技",
+  "desc": "通电就能在透明与不透明间切换，一个按钮解决隐私与遮光。",
+  "kw": [
+   "变色",
+   "隐私",
+   "遮光"
+  ],
+  "imgq": "electrochromic smart glass",
+  "src": "commons",
+  "bq": "电致变色玻璃",
+  "img": "img/HT-121.jpg",
+  "img_credit": "电致变色玻璃分享——实拍大面积且无极均匀变色玻璃 · zhuanlan.zhihu.com",
+  "img_src": "web",
+  "img_size": "1100x815"
+ },
+ {
+  "id": "HT-122",
+  "name": "可折叠家具",
+  "tag": "家具",
+  "desc": "桌、床、椅都能收成薄片，房间在一天里切换成不同用途。",
+  "kw": [
+   "折叠",
+   "变形",
+   "省空间"
+  ],
+  "imgq": "folding furniture compact apartment",
+  "src": "commons",
+  "bq": "折叠家具",
+  "img": "img/HT-122.jpg",
+  "img_credit": "小户型拒绝蜗居,这些折叠家具,能让你家省出好几倍空间! · news.sohu.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-123",
+  "name": "壁挂折叠床",
+  "tag": "家具",
+  "desc": "白天是一面墙，晚上放下来是一张床，把时间叠进空间里。",
+  "kw": [
+   "壁床",
+   "翻转",
+   "时间"
+  ],
+  "imgq": "murphy wall bed folded",
+  "src": "commons",
+  "bq": "壁挂折叠床",
+  "img": "img/HT-123.jpg",
+  "img_credit": "小户型福音!折叠两用沙发床推荐 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1440"
+ },
+ {
+  "id": "HT-124",
+  "name": "吊床与悬挂椅",
+  "tag": "家具",
+  "desc": "靠悬挂把身体包住，轻微晃动本身就有安定的效果。",
+  "kw": [
+   "悬挂",
+   "包裹",
+   "安定"
+  ],
+  "imgq": "hanging chair swing indoor",
+  "src": "commons",
+  "bq": "室内 吊床",
+  "img": "img/HT-124.jpg",
+  "img_credit": "舒服,吊床,室内,自然美,住宅房间 · www.veer.com",
+  "img_src": "web",
+  "img_size": "1100x733"
+ },
+ {
+  "id": "HT-125",
+  "name": "桑拿房",
+  "tag": "体验",
+  "desc": "高温加冷水，靠极端的温差让身体重新感觉到自己。",
+  "kw": [
+   "高温",
+   "温差",
+   "放松"
+  ],
+  "imgq": "wooden sauna interior",
+  "src": "commons",
+  "bq": "木质桑拿房",
+  "img": "img/HT-125.jpg",
+  "img_credit": "木质桑拿房图片免费下载-3d溜溜图库大全 · linggantu.3d66.com",
+  "img_src": "web",
+  "img_size": "1100x825"
+ },
+ {
+  "id": "HT-126",
+  "name": "无边际泳池",
+  "tag": "体验",
+  "desc": "视觉上把水面延伸到地平线，小空间也能造出无限感。",
+  "kw": [
+   "无边际",
+   "水面",
+   "延伸"
+  ],
+  "imgq": "infinity pool view",
+  "src": "commons",
+  "bq": "无边际泳池",
+  "img": "img/HT-126.jpg",
+  "img_credit": "无边际泳池party,小伙伴们快来一起围观 · m.dianping.com",
+  "img_src": "web",
+  "img_size": "1100x1466"
+ },
+ {
+  "id": "HT-127",
+  "name": "漂浮舱",
+  "tag": "体验",
+  "desc": "高盐温水让人自己浮起来，感官剥夺后身体彻底松掉。",
+  "kw": [
+   "漂浮",
+   "无重力",
+   "感官"
+  ],
+  "imgq": "floatation tank sensory deprivation",
+  "src": "commons",
+  "bq": "漂浮舱",
+  "img": "img/HT-127.jpg",
+  "img_credit": "想要了解漂浮舱(看懂这一篇就够)! - 哔哩哔哩 · www.bilibili.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-128",
+  "name": "冥想舱",
+  "tag": "体验",
+  "desc": "隔音、调光、限时的独立小空间，把「什么都不做」产品化。",
+  "kw": [
+   "冥想",
+   "隔音",
+   "独处"
+  ],
+  "imgq": "meditation pod interior",
+  "src": "commons",
+  "bq": "冥想舱",
+  "img": "img/HT-128.jpg",
+  "img_credit": "床上冥想超级放松 · m.dianping.com",
+  "img_src": "web",
+  "img_size": "1100x825"
+ },
+ {
+  "id": "HT-129",
+  "name": "声音浴",
+  "tag": "体验",
+  "desc": "铜锣、颂钵的低频振动直接作用在身体上，比听觉更深一层。",
+  "kw": [
+   "低频",
+   "振动",
+   "声疗"
+  ],
+  "imgq": "sound bath singing bowls",
+  "src": "commons",
+  "bq": "颂钵 声音疗愈",
+  "img": "img/HT-129.jpg",
+  "img_credit": "让颂钵为你按下暂停键 #深圳颂钵疗愈沙龙活动,#金鹰声音疗愈,#五音疗 · www.acfun.cn",
+  "img_src": "web",
+  "img_size": "1100x687"
+ },
+ {
+  "id": "HT-130",
+  "name": "香氛扩散系统",
+  "tag": "体验",
+  "desc": "中央空调里加一路香氛，整栋楼的记忆都挂在同一个气味上。",
+  "kw": [
+   "香氛",
+   "扩散",
+   "记忆"
+  ],
+  "imgq": "scent diffuser hotel lobby",
+  "src": "commons",
+  "bq": "香氛扩散器",
+  "img": "img/HT-130.jpg",
+  "img_credit": "木球款无火香薰扩散器香薰瓶空瓶高级酒店diy香水分装香氛扩散器 · fanyi.taobao.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-131",
+  "name": "头等舱套间",
+  "tag": "旅行",
+  "desc": "一扇拉门隔出的小房间，把座椅变成床、把公共空间变成私人领地。",
+  "kw": [
+   "拉门",
+   "私密",
+   "平躺"
+  ],
+  "imgq": "airline first class suite cabin",
+  "src": "commons",
+  "bq": "头等舱 套间",
+  "img": "img/HT-131.jpg",
+  "img_credit": "五星满分!新加坡航空纽约-新加坡头等舱套间体验 - 美国信用卡指南 · staging.uscreditcardguide.com",
+  "img_src": "web",
+  "img_size": "1100x722"
+ },
+ {
+  "id": "HT-132",
+  "name": "飞机餐盘设计",
+  "tag": "食品",
+  "desc": "所有东西都得卡在托盘凹槽里，倾斜和颠簸中也不能滑动。",
+  "kw": [
+   "托盘",
+   "固定",
+   "倾斜"
+  ],
+  "imgq": "airplane meal tray service",
+  "src": "commons",
+  "bq": "飞机餐 摆盘",
+  "img": "img/HT-132.jpg",
+  "img_credit": "星宇航空体验:飞机餐太好吃了! · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1084x800"
+ },
+ {
+  "id": "HT-133",
+  "name": "冻干咖啡",
+  "tag": "食品",
+  "desc": "低温真空把水分抽走，留下能长期存放的粉末，加水即溶。",
+  "kw": [
+   "冻干",
+   "速溶",
+   "长期"
+  ],
+  "imgq": "freeze dried instant coffee",
+  "src": "commons",
+  "bq": "冻干咖啡",
+  "img": "img/HT-133.jpg",
+  "img_credit": "冻干咖啡,谁才是性价比之王?同样是冻干,凭啥摩可纳卖这么贵?最近我喝 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1397"
+ },
+ {
+  "id": "HT-134",
+  "name": "自热餐盒",
+  "tag": "食品",
+  "desc": "生石灰遇水放热的化学反应，让一顿热饭不需要火也不需要电。",
+  "kw": [
+   "自热",
+   "化学反应",
+   "无火"
+  ],
+  "imgq": "self heating meal box",
+  "src": "commons",
+  "bq": "自热米饭",
+  "img": "img/HT-134.jpg",
+  "img_credit": "素自热米饭,热菜车上吃 方便可口省心 超方便的自热米饭 简直就是车上 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1470"
+ },
+ {
+  "id": "HT-135",
+  "name": "真空低温慢煮",
+  "tag": "食品",
+  "desc": "密封袋里恒温水浴几小时，把温度控制精确到半度。",
+  "kw": [
+   "真空",
+   "恒温",
+   "精确"
+  ],
+  "imgq": "sous vide cooking water bath",
+  "src": "commons",
+  "bq": "低温慢煮 真空",
+  "img": "img/HT-135.jpg",
+  "img_credit": "揭秘我的秘密武器:真空低温慢煮法 🥩🥗 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1078"
+ },
+ {
+  "id": "HT-136",
+  "name": "分子料理球化",
+  "tag": "食品",
+  "desc": "用海藻酸钠让液体外层瞬间凝胶，酱汁变成会爆开的珠子。",
+  "kw": [
+   "球化",
+   "凝胶",
+   "玩"
+  ],
+  "imgq": "molecular gastronomy spherification",
+  "src": "commons",
+  "bq": "分子料理 球化",
+  "img": "img/HT-136.jpg",
+  "img_credit": "分子料理教學--魚子狀 反向球化製造球體 · m.bilibili.com",
+  "img_src": "web",
+  "img_size": "1100x618"
+ },
+ {
+  "id": "HT-137",
+  "name": "可食用包装",
+  "tag": "食品",
+  "desc": "用海藻膜把饮料或调料包住，吃完连包装一起吃。",
+  "kw": [
+   "可食",
+   "零废弃",
+   "膜"
+  ],
+  "imgq": "edible packaging seaweed",
+  "src": "commons",
+  "bq": "可食用包装",
+  "img": "img/HT-137.jpg",
+  "img_credit": "花生酥包装袋 各类零食包装袋 食品包装袋生产定制 食品自立袋 包装袋 · www.zchui.com",
+  "img_src": "web",
+  "img_size": "1100x1466"
+ },
+ {
+  "id": "HT-138",
+  "name": "水培蔬菜墙",
+  "tag": "食品",
+  "desc": "垂直管道循环营养液，一平方米能长十几株叶菜，还当绿植看。",
+  "kw": [
+   "水培",
+   "垂直",
+   "绿墙"
+  ],
+  "imgq": "hydroponic vertical garden wall",
+  "src": "commons",
+  "bq": "水培蔬菜 种植墙",
+  "img": "img/HT-138.jpg",
+  "img_credit": "竹墙垂直水培蔬菜种植 · www.veer.com",
+  "img_src": "web",
+  "img_size": "1100x733"
+ },
+ {
+  "id": "HT-139",
+  "name": "蚯蚓堆肥箱",
+  "tag": "食品",
+  "desc": "厨余交给蚯蚓，几周后变成黑土，循环在厨房里就完成了。",
+  "kw": [
+   "堆肥",
+   "厨余",
+   "循环"
+  ],
+  "imgq": "worm composting bin kitchen",
+  "src": "commons",
+  "bq": "蚯蚓堆肥箱",
+  "img": "img/HT-139.jpg",
+  "img_credit": "蚯蚓堆肥箱:从零到收获 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x802"
+ },
+ {
+  "id": "HT-140",
+  "name": "真空封装机",
+  "tag": "家电",
+  "desc": "抽掉空气延缓氧化，食物体积缩小、保质期拉长。",
+  "kw": [
+   "真空",
+   "封装",
+   "保鲜"
+  ],
+  "imgq": "vacuum sealer food packaging",
+  "src": "commons",
+  "bq": "真空封装机",
+  "img": "img/HT-140.jpg",
+  "img_credit": "二次真空封装机适用于不同规格的产品电池,调节简单方便.#和胜自动化 · www.bilibili.com",
+  "img_src": "web",
+  "img_size": "1100x618"
+ },
+ {
+  "id": "HT-141",
+  "name": "耐刮镜片涂层",
+  "tag": "材料科技",
+  "desc": "航天头盔抗刮涂层转成眼镜和屏幕的耐磨层，戴一年也不花。",
+  "kw": [
+   "耐磨",
+   "涂层",
+   "透明"
+  ],
+  "imgq": "eyeglasses lens closeup",
+  "src": "commons",
+  "bq": "防刮 镜片 镀膜",
+  "img": "img/HT-141.jpg",
+  "img_credit": "镜片制造中起到防刮,防尘作用lens coating masking film 专用于镀膜 · fanyi.taobao.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-142",
+  "name": "反光隔热服",
+  "tag": "服饰",
+  "desc": "镀铝外层把辐射热反射回去，消防员和救援队靠它靠近火场。",
+  "kw": [
+   "镀铝",
+   "反射",
+   "消防"
+  ],
+  "imgq": "firefighter reflective suit",
+  "src": "commons",
+  "bq": "隔热 反光 防护服",
+  "img": "img/HT-142.jpg",
+  "img_credit": "特氟龙反光雨衣:高性能防护 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-143",
+  "name": "气凝胶保温层",
+  "tag": "材料科技",
+  "desc": "99% 是空气的固体，薄薄一层就顶得上几厘米传统保温棉。",
+  "kw": [
+   "气凝胶",
+   "超薄",
+   "保温"
+  ],
+  "imgq": "aerogel insulation material",
+  "src": "commons",
+  "bq": "气凝胶 保温材料",
+  "img": "img/HT-143.jpg",
+  "img_credit": "2026工业保温材料选型指南:主流气凝胶涂料多维对比_隆源_防腐_项目 · www.sohu.com",
+  "img_src": "web",
+  "img_size": "1100x806"
+ },
+ {
+  "id": "HT-144",
+  "name": "相变降温背心",
+  "tag": "服饰",
+  "desc": "冰袋或相变材料放进夹层，让高温作业的人身上挂一块凉。",
+  "kw": [
+   "降温",
+   "相变",
+   "作业"
+  ],
+  "imgq": "cooling vest phase change",
+  "src": "commons",
+  "bq": "相变 降温背心",
+  "img": "img/HT-144.jpg",
+  "img_credit": "隔热服-隔热服批发价格,型号大全,价格一览,厂家直销 - 1688工业品 · www.1688.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-145",
+  "name": "外骨骼助力",
+  "tag": "健康",
+  "desc": "电机在髋和膝上出力，帮人抬重物或重新走路。",
+  "kw": [
+   "外骨骼",
+   "助力",
+   "康复"
+  ],
+  "imgq": "exoskeleton assistive device",
+  "src": "commons",
+  "bq": "外骨骼 助力",
+  "img": "img/HT-145.jpg",
+  "img_credit": "程天科技外骨骼助力行走器:重新定义自由行走的科技力量 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-146",
+  "name": "抗荷服",
+  "tag": "服饰",
+  "desc": "充气裤腿压住下肢血管，让血液别在机动时离开大脑。",
+  "kw": [
+   "加压",
+   "血液",
+   "机动"
+  ],
+  "imgq": "g suit pilot anti g",
+  "src": "commons",
+  "bq": "抗荷服 飞行员",
+  "img": "img/HT-146.jpg",
+  "img_credit": "歼10飞行前细致准备 女飞行员现场穿抗荷服_网易新闻 · news.163.com",
+  "img_src": "web",
+  "img_size": "1100x733"
+ },
+ {
+  "id": "HT-147",
+  "name": "智能手环睡眠监测",
+  "tag": "健康",
+  "desc": "用加速度和心率推断睡眠阶段，把「睡得好不好」变成数据。",
+  "kw": [
+   "监测",
+   "睡眠",
+   "数据"
+  ],
+  "imgq": "fitness tracker wristband sleep",
+  "src": "commons",
+  "bq": "智能手环 睡眠监测",
+  "img": "img/HT-147.jpg",
+  "img_credit": "didop1睡眠手环是一款健康智能手环,主打深度睡眠监测和脑波舒缓技术, · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x733"
+ },
+ {
+  "id": "HT-148",
+  "name": "远程问诊",
+  "tag": "健康",
+  "desc": "视频加上家用检测设备，让医生不必在同一个房间里。",
+  "kw": [
+   "远程",
+   "视频",
+   "问诊"
+  ],
+  "imgq": "telemedicine video consultation",
+  "src": "commons",
+  "bq": "远程问诊 视频",
+  "img": "img/HT-148.jpg",
+  "img_credit": "凌晨胃痛难入眠?怡安医疗远程问诊送安心,医疗级服务真能 \"治\"_平台_ · news.sohu.com",
+  "img_src": "web",
+  "img_size": "1100x618"
+ },
+ {
+  "id": "HT-149",
+  "name": "家用超声设备",
+  "tag": "健康",
+  "desc": "探头插进手机，自己就能看到身体里面的图像。",
+  "kw": [
+   "超声",
+   "家用",
+   "自检"
+  ],
+  "imgq": "portable ultrasound probe phone",
+  "src": "commons",
+  "bq": "手持 超声",
+  "img": "img/HT-149.jpg",
+  "img_credit": "舒美手持式超声波处理器kbc-200s_参数_价格-仪器信息网 · www.instrument.com.cn",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-150",
+  "name": "自动体外除颤器",
+  "tag": "健康",
+  "desc": "会说话的急救箱，贴上电极就告诉你该按哪里。",
+  "kw": [
+   "急救",
+   "语音",
+   "傻瓜化"
+  ],
+  "imgq": "AED defibrillator public",
+  "src": "commons",
+  "bq": "自动体外除颤器",
+  "img": "img/HT-150.jpg",
+  "img_credit": "半自动体外除颤器 b1 · www.huanxiyl.com",
+  "img_src": "web",
+  "img_size": "913x500"
+ },
+ {
+  "id": "HT-151",
+  "name": "无线充电台面",
+  "tag": "家电",
+  "desc": "桌面里埋线圈，手机放上去就充，省掉一根会缠住的线。",
+  "kw": [
+   "无线",
+   "台面",
+   "无绳"
+  ],
+  "imgq": "wireless charging pad desk",
+  "src": "commons",
+  "bq": "桌面 无线充电",
+  "img": "img/HT-151.jpg",
+  "img_credit": "魅族pandaer二合一桌面无线充电器轻测 最近体验到了魅族的 pandaer  · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x733"
+ },
+ {
+  "id": "HT-152",
+  "name": "磁吸收纳系统",
+  "tag": "家居",
+  "desc": "刀架、工具板、调料罐全靠磁铁吸住，取放都在一步之内。",
+  "kw": [
+   "磁吸",
+   "收纳",
+   "一步"
+  ],
+  "imgq": "magnetic knife rack wall",
+  "src": "commons",
+  "bq": "磁吸收纳 厨房",
+  "img": "img/HT-152.jpg",
+  "img_credit": "厨房收纳神器!免钉磁吸板让台面瞬间整洁 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1408"
+ },
+ {
+  "id": "HT-153",
+  "name": "拉链收纳袋",
+  "tag": "日用",
+  "desc": "透明网袋加编号，让所有小东西都有确定的归属位置。",
+  "kw": [
+   "整理",
+   "编号",
+   "透明"
+  ],
+  "imgq": "packing cubes travel organizer",
+  "src": "commons",
+  "bq": "旅行 收纳袋",
+  "img": "img/HT-153.jpg",
+  "img_credit": "旅行收纳袋衣物压缩袋行李箱内衣内裤整理袋旅游出差衣服分装挂袋 · www.douyin.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-154",
+  "name": "免洗洗手液",
+  "tag": "日用",
+  "desc": "酒精凝胶不用水就能清洁，是缺水环境最直接的答案。",
+  "kw": [
+   "免水",
+   "酒精",
+   "清洁"
+  ],
+  "imgq": "hand sanitizer bottle",
+  "src": "commons",
+  "bq": "免洗洗手液",
+  "img": "img/HT-154.jpg",
+  "img_credit": "办公室必备!免洗洗手液推荐 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1099"
+ },
+ {
+  "id": "HT-155",
+  "name": "无水洗发粉",
+  "tag": "日用",
+  "desc": "粉末吸油再梳走，头发看起来像刚洗过，一滴水都不用。",
+  "kw": [
+   "免水",
+   "吸油",
+   "便携"
+  ],
+  "imgq": "dry shampoo powder",
+  "src": "commons",
+  "bq": "免洗 洗发粉",
+  "img": "img/HT-155.jpg",
+  "img_credit": "伊风蓬蓬粉免洗洗发水头发蓬松神器控油去油头高颅顶洗发露干发粉 · 淘宝",
+  "img_src": "web",
+  "img_size": "500x500"
+ },
+ {
+  "id": "HT-156",
+  "name": "压缩毛巾",
+  "tag": "日用",
+  "desc": "硬币大小一片，遇水几秒展开成完整毛巾。",
+  "kw": [
+   "压缩",
+   "遇水",
+   "便携"
+  ],
+  "imgq": "compressed towel tablet",
+  "src": "commons",
+  "bq": "压缩毛巾",
+  "img": "img/HT-156.jpg",
+  "img_credit": "旅行必备:便携式压缩毛巾推荐 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1412"
+ },
+ {
+  "id": "HT-157",
+  "name": "折叠水桶",
+  "tag": "日用",
+  "desc": "硅胶折叠后只有几厘米高，撑开能装十升水。",
+  "kw": [
+   "折叠",
+   "硅胶",
+   "省空间"
+  ],
+  "imgq": "collapsible silicone bucket",
+  "src": "commons",
+  "bq": "折叠水桶",
+  "img": "img/HT-157.jpg",
+  "img_credit": "户外干活必备!折叠水桶,方便带水装水容量大 · quanmin.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1466"
+ },
+ {
+  "id": "HT-158",
+  "name": "抽真空压缩袋",
+  "tag": "日用",
+  "desc": "衣物抽掉空气后体积缩到三分之一，行李空间重新分配。",
+  "kw": [
+   "真空",
+   "压缩",
+   "行李"
+  ],
+  "imgq": "vacuum storage bag clothes",
+  "src": "commons",
+  "bq": "真空压缩袋",
+  "img": "img/HT-158.jpg",
+  "img_credit": "免抽气真空压缩袋衣服收纳袋加厚衣物被子专用大容量换季收纳加厚-淘 · www.taobao.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-159",
+  "name": "便携洗衣袋",
+  "tag": "日用",
+  "desc": "密封袋里加水加洗涤剂，揉搓十几分钟就是一次手洗。",
+  "kw": [
+   "便携",
+   "手洗",
+   "密封"
+  ],
+  "imgq": "portable washing bag laundry",
+  "src": "commons",
+  "bq": "便携 折叠 洗衣机",
+  "img": "img/HT-159.jpg",
+  "img_credit": "便携式折叠洗衣机迷你洗衣神器衣内裤袜子婴幼儿洗衣机一件代发价格, · www.chinagoods.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-160",
+  "name": "紫外线消毒盒",
+  "tag": "家电",
+  "desc": "UV-C 照几分钟，把牙刷、手机、口罩表面的微生物打掉。",
+  "kw": [
+   "UV",
+   "消毒",
+   "表面"
+  ],
+  "imgq": "UV sterilizer box",
+  "src": "commons",
+  "bq": "紫外线消毒盒",
+  "img": "img/HT-160.jpg",
+  "img_credit": "【飞利浦】紫外线消毒盒便携小型家用首饰杀菌机化妆品美妆工具杀菌盒 · mobile.yangkeduo.com",
+  "img_src": "web",
+  "img_size": "500x500"
+ },
+ {
+  "id": "HT-161",
+  "name": "超声波清洗机",
+  "tag": "家电",
+  "desc": "高频振动在水里产生微小气泡，把缝隙里的脏东西震出来。",
+  "kw": [
+   "超声",
+   "气泡",
+   "缝隙"
+  ],
+  "imgq": "ultrasonic cleaner jewelry",
+  "src": "commons",
+  "bq": "超声波清洗机",
+  "img": "img/HT-161.jpg",
+  "img_credit": "ppt简单绘制超声波清洗机 · www.bilibili.com",
+  "img_src": "web",
+  "img_size": "1100x825"
+ },
+ {
+  "id": "HT-162",
+  "name": "蒸汽清洁机",
+  "tag": "家电",
+  "desc": "高温蒸汽不用洗涤剂就能去油杀菌，用水量极少。",
+  "kw": [
+   "蒸汽",
+   "高温",
+   "少量水"
+  ],
+  "imgq": "steam cleaner machine",
+  "src": "commons",
+  "bq": "蒸汽清洁机",
+  "img": "img/HT-162.jpg",
+  "img_credit": "蒸汽清洁机王者:卡赫sc5d的惊人效果 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1342"
+ },
+ {
+  "id": "HT-163",
+  "name": "扫地机器人",
+  "tag": "家电",
+  "desc": "自己规划路径、自己回充，让「地面干净」变成一件不需要人的事。",
+  "kw": [
+   "自动",
+   "路径",
+   "回充"
+  ],
+  "imgq": "robot vacuum cleaner floor",
+  "src": "commons",
+  "bq": "扫地机器人",
+  "img": "img/HT-163.jpg",
+  "img_credit": "扫地机器人的特点和功能是什么?一文说清,3款爆款让你躺着搞定家务 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x618"
+ },
+ {
+  "id": "HT-164",
+  "name": "智能窗帘轨道",
+  "tag": "家居",
+  "desc": "定时、语音、光感三种触发，房间跟着太阳一起醒。",
+  "kw": [
+   "自动",
+   "光感",
+   "节奏"
+  ],
+  "imgq": "motorized curtain track window",
+  "src": "commons",
+  "bq": "电动窗帘轨道",
+  "img": "img/HT-164.jpg",
+  "img_credit": "电动窗帘轨道哪个品牌好?窗帘轨道品牌排行最建议买的前三名评测 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-165",
+  "name": "氛围灯带",
+  "tag": "家居",
+  "desc": "一条柔性灯带能沿任意曲线铺开，把墙线和地脚变成光源。",
+  "kw": [
+   "柔性",
+   "灯带",
+   "氛围"
+  ],
+  "imgq": "LED strip light interior",
+  "src": "commons",
+  "bq": "氛围灯带",
+  "img": "img/HT-165.jpg",
+  "img_credit": "接入米家,懒人式收纳的炫彩rgb拾音氛围灯带它来了!纳拓拾音星河灯评 · mt.sohu.com",
+  "img_src": "web",
+  "img_size": "1100x1466"
+ },
+ {
+  "id": "HT-166",
+  "name": "投影仪天幕",
+  "tag": "娱乐",
+  "desc": "一面墙或一块幕布，空间不够时用光造出一个更大的房间。",
+  "kw": [
+   "投影",
+   "虚拟空间",
+   "大屏"
+  ],
+  "imgq": "projector home cinema wall",
+  "src": "commons",
+  "bq": "投影仪 家居",
+  "img": "img/HT-166.jpg",
+  "img_credit": "大牌投影仪家用超高清家用卧室投影智能家庭影院 (云台投影 600cvia流 · pcdetail.taobao.com",
+  "img_src": "web",
+  "img_size": "1100x1466"
+ },
+ {
+  "id": "HT-167",
+  "name": "VR 头显",
+  "tag": "娱乐",
+  "desc": "戴上就换一个空间，是封闭环境里最便宜的「出门」。",
+  "kw": [
+   "虚拟",
+   "换空间",
+   "沉浸"
+  ],
+  "imgq": "VR headset user",
+  "src": "commons",
+  "bq": "VR 头显",
+  "img": "img/HT-167.jpg",
+  "img_credit": "meta宣布将终止对初代quest vr头显的支持,而圣安地列斯vr版还在开发 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-168",
+  "name": "骨传导耳机",
+  "tag": "娱乐",
+  "desc": "贴着颧骨传声，耳朵保持开放，既能听音乐又不隔绝环境。",
+  "kw": [
+   "骨传导",
+   "开放",
+   "安全"
+  ],
+  "imgq": "bone conduction headphones",
+  "src": "commons",
+  "bq": "骨传导耳机",
+  "img": "img/HT-168.jpg",
+  "img_credit": "骨传导耳机:沉浸式音乐体验的秘密武器 🎧 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1451"
+ },
+ {
+  "id": "HT-169",
+  "name": "沉浸式投影餐厅",
+  "tag": "体验",
+  "desc": "四面墙都是画面，吃饭时天花板在放海底或星空。",
+  "kw": [
+   "沉浸",
+   "投影",
+   "场景"
+  ],
+  "imgq": "immersive projection dining room",
+  "src": "commons",
+  "bq": "沉浸式投影餐厅",
+  "img": "img/HT-169.jpg",
+  "img_credit": "餐桌投影 沉浸式光影餐厅 · www.bilibili.com",
+  "img_src": "web",
+  "img_size": "1100x618"
+ },
+ {
+  "id": "HT-170",
+  "name": "黑胶唱片机",
+  "tag": "文化",
+  "desc": "有仪式感的实体操作，放下一根针本身就是一段时间的开始。",
+  "kw": [
+   "仪式",
+   "实体",
+   "慢"
+  ],
+  "imgq": "vinyl record player turntable",
+  "src": "commons",
+  "bq": "黑胶唱片机",
+  "img": "img/HT-170.jpg",
+  "img_credit": "宾利黑胶唱片机:高性价比的音乐艺术品 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1443"
+ },
+ {
+  "id": "HT-171",
+  "name": "手冲咖啡器具",
+  "tag": "文化",
+  "desc": "磨豆、注水、等待，全程五分钟，把注意力收回到一件小事上。",
+  "kw": [
+   "手冲",
+   "等待",
+   "专注"
+  ],
+  "imgq": "pour over coffee brewing",
+  "src": "commons",
+  "bq": "手冲咖啡 器具",
+  "img": "img/HT-171.jpg",
+  "img_credit": "🏠 家庭手冲咖啡必备器具清单 ☕️ · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x778"
+ },
+ {
+  "id": "HT-172",
+  "name": "茶道茶席",
+  "tag": "文化",
+  "desc": "一套固定动作和器物，用流程本身制造一段安静的时间。",
+  "kw": [
+   "流程",
+   "器物",
+   "安静"
+  ],
+  "imgq": "tea ceremony set",
+  "src": "commons",
+  "bq": "日式 茶席",
+  "img": "img/HT-172.jpg",
+  "img_credit": "传统日式茶席,木质茶具尽显雅致 · linggantu.3d66.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-173",
+  "name": "香薰蜡烛",
+  "tag": "文化",
+  "desc": "明火在小空间里有特殊的存在感，光和味道一起维持气氛。",
+  "kw": [
+   "明火",
+   "香",
+   "气氛"
+  ],
+  "imgq": "scented candle burning",
+  "src": "commons",
+  "bq": "香薰蜡烛",
+  "img": "img/HT-173.jpg",
+  "img_credit": "把干花香薰蜡烛摆桌面3分钟,整个房间就变森系咖啡馆🌿 · jianghu.taobao.com",
+  "img_src": "web",
+  "img_size": "1100x1466"
+ },
+ {
+  "id": "HT-174",
+  "name": "植物墙",
+  "tag": "家居",
+  "desc": "一整面活的绿墙，同时是空气、湿度和情绪的调节器。",
+  "kw": [
+   "绿墙",
+   "湿度",
+   "情绪"
+  ],
+  "imgq": "living green wall interior",
+  "src": "commons",
+  "bq": "室内植物墙",
+  "img": "img/HT-174.jpg",
+  "img_credit": "安康室内植物墙制作 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x865"
+ },
+ {
+  "id": "HT-175",
+  "name": "苔藓微景观",
+  "tag": "家居",
+  "desc": "玻璃罐里一个自循环的小世界，几乎不用照顾。",
+  "kw": [
+   "微景观",
+   "自循环",
+   "低维护"
+  ],
+  "imgq": "terrarium moss glass jar",
+  "src": "commons",
+  "bq": "苔藓 微景观",
+  "img": "img/HT-175.jpg",
+  "img_credit": "鲜活苔藓微景观青苔盆景桌面绿植diy创意家居迷你小盆栽四季常青 · fanyi.taobao.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-176",
+  "name": "水族箱",
+  "tag": "家居",
+  "desc": "一片会动的蓝色，灯光和水声自带催眠效果。",
+  "kw": [
+   "水",
+   "蓝色",
+   "催眠"
+  ],
+  "imgq": "aquarium tank blue light",
+  "src": "commons",
+  "bq": "水族箱 家居",
+  "img": "img/HT-176.jpg",
+  "img_credit": "客厅水族箱:家居装饰新选择 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1402"
+ },
+ {
+  "id": "HT-177",
+  "name": "猫爬架与宠物舱",
+  "tag": "家居",
+  "desc": "给动物一套三维动线，让它们在小空间里也能垂直活动。",
+  "kw": [
+   "宠物",
+   "垂直",
+   "动线"
+  ],
+  "imgq": "cat tree climbing indoor",
+  "src": "commons",
+  "bq": "猫爬架",
+  "img": "img/HT-177.jpg",
+  "img_credit": "猫咪乐园必备:哼尼猫爬架猫树大空间猫窝四季通用不占地猫爬架秋千 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-178",
+  "name": "婴儿摇篮",
+  "tag": "家居",
+  "desc": "轻晃加包裹，用最少的动作让一个小生命安静下来。",
+  "kw": [
+   "包裹",
+   "摇晃",
+   "安抚"
+  ],
+  "imgq": "baby bassinet nursery",
+  "src": "commons",
+  "bq": "婴儿摇篮",
+  "img": "img/HT-178.jpg",
+  "img_credit": "婴儿摇篮提篮便携小睡篮床中床新生儿手提篮婴儿躺椅手工编织_虎窝淘 · mungfali.com",
+  "img_src": "web",
+  "img_size": "1100x1102"
+ },
+ {
+  "id": "HT-179",
+  "name": "无障碍卫浴",
+  "tag": "家居",
+  "desc": "扶手、座椅、防滑和足够转身的半径，让人能独立完成洗澡。",
+  "kw": [
+   "扶手",
+   "独立",
+   "安全"
+  ],
+  "imgq": "accessible bathroom grab bar",
+  "src": "commons",
+  "bq": "无障碍卫生间",
+  "img": "img/HT-179.jpg",
+  "img_credit": "无障碍卫生间 · www.xiaohongshu.com",
+  "img_src": "web",
+  "img_size": "1100x824"
+ },
+ {
+  "id": "HT-180",
+  "name": "恒温淋浴系统",
+  "tag": "家电",
+  "desc": "混水阀把水温锁死在一度以内，不会因为别人开水突然变冷。",
+  "kw": [
+   "恒温",
+   "稳定",
+   "淋浴"
+  ],
+  "imgq": "thermostatic shower valve",
+  "src": "commons",
+  "bq": "恒温淋浴 系统",
+  "img": "img/HT-180.jpg",
+  "img_credit": "壁挂式枪灰色黄铜水力发电钢琴键数字智能led恒温淋浴龙头水龙头系统 · suzhou.wangzhanmao.com",
+  "img_src": "web",
+  "img_size": "1100x1015"
+ },
+ {
+  "id": "HT-181",
+  "name": "节水花洒",
+  "tag": "家电",
+  "desc": "混入空气让水束看起来一样大，实际用水减半。",
+  "kw": [
+   "节水",
+   "空气",
+   "感知"
+  ],
+  "imgq": "shower head water spray",
+  "src": "commons",
+  "bq": "节水花洒",
+  "img": "img/HT-181.jpg",
+  "img_credit": "花洒怎么选?这款雨淋节水花洒让你洗澡更舒服 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1000x666"
+ },
+ {
+  "id": "HT-182",
+  "name": "真空马桶",
+  "tag": "家电",
+  "desc": "飞机和高铁在用，靠气压差吸走污物，一次只用几百毫升水。",
+  "imgq": "vacuum toilet aircraft lavatory",
+  "kw": [
+   "真空",
+   "节水",
+   "吸力"
+  ],
+  "src": "commons",
+  "bq": "真空马桶 房车",
+  "img": "img/HT-182.jpg",
+  "img_credit": "从黑水箱到焚烧炉:房车马桶进化史 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1000x639"
+ },
+ {
+  "id": "HT-183",
+  "name": "厨余粉碎机",
+  "tag": "家电",
+  "desc": "把残渣打碎冲走，省掉一袋会发味的垃圾。",
+  "kw": [
+   "粉碎",
+   "残渣",
+   "省空间"
+  ],
+  "imgq": "kitchen food waste disposer sink",
+  "src": "commons",
+  "bq": "厨余垃圾处理器",
+  "img": "img/HT-183.jpg",
+  "img_credit": "一,节省时间劳力今天,一起来看看厨余垃圾处理器的那些优势吧. · www.sohu.com",
+  "img_src": "web",
+  "img_size": "1100x733"
+ },
+ {
+  "id": "HT-184",
+  "name": "垃圾压缩机",
+  "tag": "家电",
+  "desc": "把一天的垃圾压成一块砖，体积缩到五分之一。",
+  "kw": [
+   "压缩",
+   "体积",
+   "砖"
+  ],
+  "imgq": "trash compactor bin",
+  "src": "commons",
+  "bq": "垃圾压缩机",
+  "img": "img/HT-184.jpg",
+  "img_credit": "分体式垃圾压缩机的优点: 1.该型压缩机垃圾装载量大,垃圾完全封闭储 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x825"
+ },
+ {
+  "id": "HT-185",
+  "name": "分类回收站",
+  "tag": "运营",
+  "desc": "用颜色、图标和开口形状引导人正确投放，减少后续分拣。",
+  "kw": [
+   "分类",
+   "引导",
+   "回收"
+  ],
+  "imgq": "recycling station sorting bins",
+  "src": "commons",
+  "bq": "垃圾分类 回收站",
+  "img": "img/HT-185.jpg",
+  "img_credit": "智能垃圾分类回收站:一体化环保设施 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-186",
+  "name": "共享储物柜",
+  "tag": "运营",
+  "desc": "扫码取物的格子，把「暂存」变成一项可计量的服务。",
+  "kw": [
+   "储物",
+   "扫码",
+   "暂存"
+  ],
+  "imgq": "smart locker parcel",
+  "src": "commons",
+  "bq": "智能储物柜",
+  "img": "img/HT-186.jpg",
+  "img_credit": "厦门健身房智能储物柜代加工服务:科技赋能储物新体验 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1000x749"
+ },
+ {
+  "id": "HT-187",
+  "name": "自助入住机",
+  "tag": "运营",
+  "desc": "刷脸、发卡、开房，把前台的三分钟压成三十秒。",
+  "kw": [
+   "自助",
+   "刷脸",
+   "效率"
+  ],
+  "imgq": "self check in kiosk hotel",
+  "src": "commons",
+  "bq": "酒店 自助入住机",
+  "img": "img/HT-187.jpg",
+  "img_credit": "酒店自助入住机有哪些功能?刷脸入住,发票打印全解析 · www.lumous.cn",
+  "img_src": "web",
+  "img_size": "1100x1466"
+ },
+ {
+  "id": "HT-188",
+  "name": "客房服务机器人",
+  "tag": "运营",
+  "desc": "送水、送毛巾、送外卖，电梯自己按，门自己敲。",
+  "kw": [
+   "配送",
+   "电梯",
+   "服务"
+  ],
+  "imgq": "hotel delivery robot",
+  "src": "commons",
+  "bq": "酒店 送物机器人",
+  "img": "img/HT-188.jpg",
+  "img_credit": "发布时间: 2024-06-23 22:08 全部评论 大家都在搜: 酒店送物机器人 · www.douyin.com",
+  "img_src": "web",
+  "img_size": "1000x749"
+ },
+ {
+  "id": "HT-189",
+  "name": "智能门锁",
+  "tag": "运营",
+  "desc": "密码、指纹、卡片、手机，进门方式越多，钥匙就越不重要。",
+  "kw": [
+   "门锁",
+   "多方式",
+   "无钥匙"
+  ],
+  "imgq": "smart door lock keypad",
+  "src": "commons",
+  "bq": "智能门锁",
+  "img": "img/HT-189.jpg",
+  "img_credit": "一把锁打开未来:小米全自动智能门锁深度体验 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1034"
+ },
+ {
+  "id": "HT-190",
+  "name": "客房能耗管理",
+  "tag": "运营",
+  "desc": "人走了自动降温关灯，插卡取电把浪费掐在源头。",
+  "kw": [
+   "能耗",
+   "自动",
+   "节能"
+  ],
+  "imgq": "hotel room energy management panel",
+  "src": "commons",
+  "bq": "酒店 客房 能耗管理",
+  "img": "img/HT-190.jpg",
+  "img_credit": "酒店客房能耗自查清单,无需专业设备,无需技术人员操作 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "949x705"
+ },
+ {
+  "id": "HT-191",
+  "name": "行李寄存与转运",
+  "tag": "旅行",
+  "desc": "从机场直送房间，人到了行李也到了，中间不落地。",
+  "kw": [
+   "转运",
+   "直达",
+   "无缝"
+  ],
+  "imgq": "luggage handling airport",
+  "src": "commons",
+  "bq": "行李寄存",
+  "img": "img/HT-191.jpg",
+  "img_credit": "南宁行李寄存.1.房租到期还没找到落脚点 2.工作过渡期频繁 - 抖音 · www.douyin.com",
+  "img_src": "web",
+  "img_size": "1000x749"
+ },
+ {
+  "id": "HT-192",
+  "name": "机场贵宾休息室",
+  "tag": "旅行",
+  "desc": "淋浴、热食、安静沙发，把等待的两小时变成一段可用的时间。",
+  "kw": [
+   "等待",
+   "淋浴",
+   "休息"
+  ],
+  "imgq": "airport lounge interior",
+  "src": "commons",
+  "bq": "机场贵宾厅",
+  "img": "img/HT-192.jpg",
+  "img_credit": "隐藏的投资,全球最令人向往的机场贵宾厅 · www.cls.cn",
+  "img_src": "web",
+  "img_size": "1100x825"
+ },
+ {
+  "id": "HT-193",
+  "name": "睡眠舱休息站",
+  "tag": "旅行",
+  "desc": "按小时租的躺平空间，机场和高铁站里最受欢迎的付费项。",
+  "kw": [
+   "按小时",
+   "躺平",
+   "中转"
+  ],
+  "imgq": "sleep pod airport",
+  "src": "commons",
+  "bq": "睡眠舱 休息站",
+  "img": "img/HT-193.jpg",
+  "img_credit": "迷你睡眠舱,广州白云机场t2到达厅1楼  白云机场的休息舱,内配备大沙 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x825"
+ },
+ {
+  "id": "HT-194",
+  "name": "房车水电桩",
+  "tag": "旅行",
+  "desc": "一个桩同时给水、给电、排污，让车变成一个能停下来的家。",
+  "kw": [
+   "补给",
+   "水电网",
+   "停靠"
+  ],
+  "imgq": "RV campsite hookup",
+  "src": "commons",
+  "bq": "房车营地 水电桩",
+  "img": "img/HT-194.jpg",
+  "img_credit": "房车营地水电桩:房车旅居生活的\"生命线\" · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x619"
+ },
+ {
+  "id": "HT-195",
+  "name": "移动储能电源",
+  "tag": "旅行",
+  "desc": "行李箱大小的电池，能给电饭锅和投影仪同时供电。",
+  "kw": [
+   "储能",
+   "便携",
+   "离网"
+  ],
+  "imgq": "portable power station battery",
+  "src": "commons",
+  "bq": "户外 移动电源",
+  "img": "img/HT-195.jpg",
+  "img_credit": "大疆dji power系列户外移动电源,户外极限终极利器 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "HT-196",
+  "name": "折叠太阳能板",
+  "tag": "旅行",
+  "desc": "像毯子一样卷起来的电池板，展开挂在车上就能充电。",
+  "kw": [
+   "折叠",
+   "太阳能",
+   "离网"
+  ],
+  "imgq": "foldable solar panel camping",
+  "src": "commons",
+  "bq": "折叠 太阳能板",
+  "img": "img/HT-196.jpg",
+  "img_credit": "折叠太阳能板200w价格,厂家,品牌,批发市场,图片优选华泰科技 · www.chinagoods.com",
+  "img_src": "web",
+  "img_size": "1100x825"
+ },
+ {
+  "id": "HT-197",
+  "name": "卫星信标",
+  "tag": "旅行",
+  "desc": "没有手机信号的地方，用卫星发一条求救或报平安。",
+  "kw": [
+   "卫星",
+   "无信号",
+   "求救"
+  ],
+  "imgq": "satellite messenger device hiking",
+  "src": "commons",
+  "bq": "卫星信标 定位",
+  "img": "img/HT-197.jpg",
+  "img_credit": "全国卫星导航定位基准站将被纳入统一监管,明年1月起实施_建设_单位_ · it.sohu.com",
+  "img_src": "web",
+  "img_size": "1100x825"
+ },
+ {
+  "id": "HT-198",
+  "name": "天文望远镜",
+  "tag": "文化",
+  "desc": "把远处的光收进一个小孔，让人重新意识到自己在哪里。",
+  "kw": [
+   "观星",
+   "光",
+   "尺度"
+  ],
+  "imgq": "telescope stargazing night",
+  "src": "commons",
+  "bq": "天文望远镜",
+  "img": "img/HT-198.jpg",
+  "img_credit": "今天给大家推荐的这款儿童天文望远镜. · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1466"
+ },
+ {
+  "id": "HT-199",
+  "name": "星图 App",
+  "tag": "文化",
+  "desc": "举起手机就告诉你头顶那颗是什么，把天空变成可读的界面。",
+  "kw": [
+   "星图",
+   "识别",
+   "抬头"
+  ],
+  "imgq": "stargazing app phone night sky",
+  "src": "commons",
+  "bq": "星图 app",
+  "img": "img/HT-199.jpg",
+  "img_credit": "星图app安卓版下载_星图app下载 v4.3.14官方免费版 - 87g手游网 · m.87g.com",
+  "img_src": "web",
+  "img_size": "1100x825"
+ },
+ {
+  "id": "HT-200",
+  "name": "极光旅行团",
+  "tag": "旅行",
+  "desc": "把一种自然现象包装成一次专程的等待，天气就是产品的一部分。",
+  "kw": [
+   "极光",
+   "等待",
+   "天气"
+  ],
+  "imgq": "aurora borealis night sky",
+  "src": "commons",
+  "bq": "极光 旅行",
+  "img": "img/HT-200.jpg",
+  "img_credit": "世界唯一全境看极光的国家,据说比外太空旅行更好玩! · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1424"
+ }
+]

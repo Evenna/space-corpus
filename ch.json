@@ -1,0 +1,1902 @@
+[
+ {
+  "id": "CH-101",
+  "name": "没有上下",
+  "tag": "物理",
+  "block": "垂直方向失效，家具、动线、灯的安装高度全部失去参照",
+  "kw": [
+   "方向",
+   "参照",
+   "重构"
+  ],
+  "twist": "把「哪个方向是上」变成可选的体验",
+  "imgq": "astronaut orientation floating module no up",
+  "src": "nasa",
+  "img": "img/CH-101.jpg",
+  "img_credit": "STS-77 crew insignia / NASA",
+  "img_src": "NASA",
+  "img_size": "900x900",
+  "bq": null
+ },
+ {
+  "id": "CH-102",
+  "name": "科氏力",
+  "tag": "物理",
+  "block": "在旋转舱里转身或走路会被侧向推，长时间会让人持续恶心",
+  "kw": [
+   "旋转",
+   "侧推",
+   "眩晕"
+  ],
+  "twist": "把眩晕包成一种「真的在飞」的信号",
+  "imgq": "rotating artificial gravity centrifuge test",
+  "src": "nasa",
+  "img": "img/CH-102.jpg",
+  "img_credit": "Space Station / NASA",
+  "img_src": "NASA",
+  "img_size": "900x627",
+  "bq": null
+ },
+ {
+  "id": "CH-103",
+  "name": "液体不下落",
+  "tag": "物理",
+  "block": "倒水、排水、冲水全部失效，液体只会挂在那里",
+  "kw": [
+   "液体",
+   "失重",
+   "重学"
+  ],
+  "twist": "让液体的反常成为表演而不是障碍",
+  "imgq": "water droplets floating microgravity experiment",
+  "src": "nasa",
+  "img": "img/CH-103.jpg",
+  "img_credit": "Faces in water bubbles / NASA",
+  "img_src": "NASA",
+  "img_size": "900x597",
+  "bq": null
+ },
+ {
+  "id": "CH-104",
+  "name": "没有对流",
+  "tag": "物理",
+  "block": "热空气不上升，火焰烧成球，气味也不会自己扩散",
+  "kw": [
+   "对流",
+   "静",
+   "扩散"
+  ],
+  "twist": "用风扇和气流重造「空气在动」的自然感",
+  "imgq": "candle flame microgravity experiment",
+  "src": "nasa",
+  "img": "img/CH-104.jpg",
+  "img_credit": "Candle Flames in Microgravity Experiment",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "CH-105",
+  "name": "气泡不漂浮",
+  "tag": "物理",
+  "block": "碳酸饮料、酵母发酵、洗澡泡沫都变成会乱跑的东西",
+  "kw": [
+   "气泡",
+   "混乱",
+   "失控"
+  ],
+  "twist": "把气泡当成可玩的对象",
+  "imgq": "bubbles liquid microgravity behavior",
+  "src": "nasa",
+  "img": "img/CH-105.jpg",
+  "img_credit": "BDPU, Helms places new test chamber into experiment module in LMS-1 Spacelab / NASA",
+  "img_src": "NASA",
+  "img_size": "900x623",
+  "bq": null
+ },
+ {
+  "id": "CH-106",
+  "name": "惯性不会消失",
+  "tag": "物理",
+  "block": "物件轻了但质量一样，撞上人和设备照样有杀伤力",
+  "kw": [
+   "惯性",
+   "撞击",
+   "质量"
+  ],
+  "twist": "把安全变成一种被设计的礼貌",
+  "imgq": "heavy equipment secured straps spacecraft",
+  "src": "nasa",
+  "img": "img/CH-106.jpg",
+  "img_credit": "KSC-2012-1043 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x599",
+  "bq": null
+ },
+ {
+  "id": "CH-107",
+  "name": "月尘",
+  "tag": "材料",
+  "block": "尖锐、带电、会磨损密封和织物，还会被吸进肺里",
+  "kw": [
+   "粉尘",
+   "磨损",
+   "污染"
+  ],
+  "twist": "把防尘做成一场仪式性的「除尘」",
+  "imgq": "lunar dust covered spacesuit boots",
+  "src": "nasa",
+  "img": "img/CH-107.jpg",
+  "img_credit": "Astronaut Harrison Schmitt uses scoop to retrieve lunar samples during EVA / NASA",
+  "img_src": "NASA",
+  "img_size": "900x900",
+  "bq": null
+ },
+ {
+  "id": "CH-108",
+  "name": "静电",
+  "tag": "物理",
+  "block": "干燥环境里到处充电，纸、毛发、粉末全都贴在身上",
+  "kw": [
+   "静电",
+   "吸附",
+   "烦人"
+  ],
+  "twist": "让静电变成可控的游戏或工具",
+  "imgq": "static electricity sparks laboratory",
+  "src": "nasa",
+  "img": "img/CH-108.jpg",
+  "img_credit": "JSC engineers visit area schools for National Engineers Week / NASA",
+  "img_src": "NASA",
+  "img_size": "900x592",
+  "bq": null
+ },
+ {
+  "id": "CH-109",
+  "name": "辐射持续",
+  "tag": "健康",
+  "block": "看不见但一直在累积，屏蔽的地方往往就是没有风景的地方",
+  "kw": [
+   "辐射",
+   "累积",
+   "取舍"
+  ],
+  "twist": "把防护做得可感知，让人安心而不是恐惧",
+  "imgq": "radiation dosimeter astronaut monitoring",
+  "src": "nasa",
+  "img": "img/CH-109.jpg",
+  "img_credit": "iss070e002869",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "CH-110",
+  "name": "屏蔽与视野的矛盾",
+  "tag": "结构",
+  "block": "最好的观景位是最大的窗口，也是最薄的防护",
+  "kw": [
+   "窗",
+   "屏蔽",
+   "矛盾"
+  ],
+  "twist": "设计一种「可以放心待着的风景位」",
+  "imgq": "space station window thick glass shield",
+  "src": "nasa",
+  "img": "img/CH-110.jpg",
+  "img_credit": "Two spacecraft attached to the International Space Station are seen through a window in th",
+  "img_src": "NASA",
+  "img_size": "900x599",
+  "bq": null
+ },
+ {
+  "id": "CH-111",
+  "name": "微流星体",
+  "tag": "安全",
+  "block": "一粒沙大小的颗粒以每秒十几公里撞上来也能击穿舱壁",
+  "kw": [
+   "撞击",
+   "穿孔",
+   "概率"
+  ],
+  "twist": "把不可见威胁变成可承担的风险叙事",
+  "imgq": "micrometeoroid impact crater panel test",
+  "src": "nasa",
+  "img": "img/CH-111.jpg",
+  "img_credit": "Orion Windows Undergoing Inspection at Kennedy Space Center / NASA",
+  "img_src": "NASA",
+  "img_size": "900x599",
+  "bq": null
+ },
+ {
+  "id": "CH-112",
+  "name": "轨道碎片",
+  "tag": "安全",
+  "block": "人类自己留下的垃圾越来越多，规避一次要烧推进剂",
+  "kw": [
+   "碎片",
+   "规避",
+   "挤"
+  ],
+  "twist": "把「空」的稀缺讲成一种价值",
+  "imgq": "orbital debris field earth visualization",
+  "src": "nasa",
+  "img": "img/CH-112.jpg",
+  "img_credit": "KSC-03pd0875 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x597",
+  "bq": null
+ },
+ {
+  "id": "CH-113",
+  "name": "失压",
+  "tag": "安全",
+  "block": "穿孔后几十秒内气压下降，必须先关门再找人",
+  "kw": [
+   "失压",
+   "秒",
+   "规程"
+  ],
+  "twist": "把应急做成不超过三步的肌肉记忆",
+  "imgq": "pressure leak test spacecraft hatch",
+  "src": "nasa",
+  "img": "img/CH-113.jpg",
+  "img_credit": "KSC-06pd1732 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x598",
+  "bq": null
+ },
+ {
+  "id": "CH-114",
+  "name": "火灾无处逃",
+  "tag": "安全",
+  "block": "封闭空间里抽烟和火焰都会扩散，灭火剂本身也有毒",
+  "kw": [
+   "火",
+   "毒",
+   "封闭"
+  ],
+  "twist": "用「绝对无火」换一种安全感",
+  "imgq": "fire extinguisher spacecraft emergency",
+  "src": "nasa",
+  "img": "img/CH-114.jpg",
+  "img_credit": "Fire/security staff member instructs STS-29 crew on fire extinguisher usage / NASA",
+  "img_src": "NASA",
+  "img_size": "900x580",
+  "bq": null
+ },
+ {
+  "id": "CH-115",
+  "name": "水的极端昂贵",
+  "tag": "资源",
+  "block": "每一滴水都要循环使用，洗澡是奢侈品",
+  "kw": [
+   "水",
+   "循环",
+   "昂贵"
+  ],
+  "twist": "把节水变成仪式而不是将就",
+  "imgq": "water recycling system tanks station",
+  "src": "nasa",
+  "img": "img/CH-115.jpg",
+  "img_credit": "KSC-08pd3207",
+  "img_src": "NASA",
+  "img_size": "598x900",
+  "bq": null
+ },
+ {
+  "id": "CH-116",
+  "name": "氧气靠制",
+  "tag": "资源",
+  "block": "氧不是空气里的默认项，是电解和化学反应的产物",
+  "kw": [
+   "氧",
+   "制取",
+   "依赖"
+  ],
+  "twist": "让呼吸这件事被看见、被感谢",
+  "imgq": "oxygen tank valves life support",
+  "src": "nasa",
+  "img": "img/CH-116.jpg",
+  "img_credit": "KSC-06pd0616 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x598",
+  "bq": null
+ },
+ {
+  "id": "CH-117",
+  "name": "二氧化碳累积",
+  "tag": "资源",
+  "block": "一群人呼出的二氧化碳必须持续移除，否则头昏嗜睡",
+  "kw": [
+   "CO2",
+   "累积",
+   "困"
+  ],
+  "twist": "把空气质量做成可读的环境语言",
+  "imgq": "carbon dioxide scrubber life support rack",
+  "src": "nasa",
+  "img": "img/CH-117.jpg",
+  "img_credit": "CO2 Scrubber (4BCO2) unit",
+  "img_src": "NASA",
+  "img_size": "703x900",
+  "bq": null
+ },
+ {
+  "id": "CH-118",
+  "name": "食物重复",
+  "tag": "资源",
+  "block": "菜单只有几十种，吃到第三周所有味道都变成同一个",
+  "kw": [
+   "重复",
+   "菜单",
+   "乏味"
+  ],
+  "twist": "用有限的原料做出无限的变化",
+  "imgq": "repeated identical meals packaged food",
+  "src": "nasa",
+  "bq": "罐头 食品 堆积",
+  "img": "img/CH-118.jpg",
+  "img_credit": "罐头怎么打开比较最简单罐头食品以其方便,耐储存的特点,成为了许多 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1000x666"
+ },
+ {
+  "id": "CH-119",
+  "name": "没有新鲜食物",
+  "tag": "资源",
+  "block": "果蔬要靠种植或补给，脆和新鲜是最先消失的",
+  "kw": [
+   "新鲜",
+   "脆",
+   "缺"
+  ],
+  "twist": "让一株自己种的菜成为最高级的奢侈",
+  "imgq": "fresh vegetables scarce greenhouse",
+  "src": "nasa",
+  "img": "img/CH-119.jpg",
+  "img_credit": "Kelly watches fruit float in the Node 1 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x598",
+  "bq": null
+ },
+ {
+  "id": "CH-120",
+  "name": "补给不可随时",
+  "tag": "资源",
+  "block": "想要的东西不能下单就到，一次货运要等几个月",
+  "kw": [
+   "等待",
+   "货运",
+   "计划"
+  ],
+  "twist": "把「等待」做成一种期待感",
+  "imgq": "cargo spacecraft docking resupply",
+  "src": "nasa",
+  "img": "img/CH-120.jpg",
+  "img_credit": "iss065e423588",
+  "img_src": "NASA",
+  "img_size": "600x900",
+  "bq": null
+ },
+ {
+  "id": "CH-121",
+  "name": "垃圾无处扔",
+  "tag": "资源",
+  "block": "垃圾不能丢出舱外，必须压缩、封存、带回或转化",
+  "kw": [
+   "垃圾",
+   "囤",
+   "处理"
+  ],
+  "twist": "把废弃物变成可以被观看的资源流",
+  "imgq": "trash bags waste storage station",
+  "src": "nasa",
+  "img": "img/CH-121.jpg",
+  "img_credit": "Skylab / NASA",
+  "img_src": "NASA",
+  "img_size": "900x1029",
+  "bq": null
+ },
+ {
+  "id": "CH-122",
+  "name": "洗衣难",
+  "tag": "日常",
+  "block": "水贵、不能晾、衣服会吸附气味，只能少洗",
+  "kw": [
+   "衣服",
+   "气味",
+   "将就"
+  ],
+  "twist": "用面料和除味工艺替代「洗」",
+  "imgq": "dirty laundry pile clothes",
+  "src": "nasa",
+  "bq": "脏衣服 堆",
+  "img": "img/CH-122.jpg",
+  "img_credit": "一堆脏衣服堆在木头表面,凌乱的概念f · www.veer.com",
+  "img_src": "web",
+  "img_size": "1000x667"
+ },
+ {
+  "id": "CH-123",
+  "name": "如厕复杂",
+  "tag": "日常",
+  "block": "需要固定、对准、真空抽吸，任何偏差都是灾难",
+  "kw": [
+   "厕所",
+   "尴尬",
+   "精度"
+  ],
+  "twist": "把最不体面的事做得体面",
+  "imgq": "space toilet vacuum hose facility",
+  "src": "nasa",
+  "img": "img/CH-123.jpg",
+  "img_credit": "The Waste and Hygiene Compartment / NASA",
+  "img_src": "NASA",
+  "img_size": "900x506",
+  "bq": null
+ },
+ {
+  "id": "CH-124",
+  "name": "洗澡受限",
+  "tag": "日常",
+  "block": "水会飘、皂会飘、排水不会自然发生",
+  "kw": [
+   "洗浴",
+   "飘",
+   "限制"
+  ],
+  "twist": "设计一种「感觉自己洗干净了」的替代仪式",
+  "imgq": "wet wipe sponge bath cleaning",
+  "src": "nasa",
+  "img": "img/CH-124.jpg",
+  "img_credit": "iss033e012541 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x597",
+  "bq": null
+ },
+ {
+  "id": "CH-125",
+  "name": "碎发与碎屑",
+  "tag": "日常",
+  "block": "剪指甲、剪头发、撕包装都会产生永远不落地的碎屑",
+  "kw": [
+   "碎屑",
+   "吸附",
+   "收拾"
+  ],
+  "twist": "把所有「会产生碎屑的动作」重新设计",
+  "imgq": "vacuum cleaner crumbs floating debris",
+  "src": "nasa",
+  "img": "img/CH-125.jpg",
+  "img_credit": "Hoshide with vacuum cleaners in JPM / NASA",
+  "img_src": "NASA",
+  "img_size": "900x597",
+  "bq": null
+ },
+ {
+  "id": "CH-126",
+  "name": "气味无法散去",
+  "tag": "环境",
+  "block": "没有自然换气，做饭味、体味、清洁剂味会一层层叠加",
+  "kw": [
+   "气味",
+   "叠加",
+   "闷"
+  ],
+  "twist": "用香氛和气流做出「空间分区」",
+  "imgq": "air filter ventilation cabin smell",
+  "src": "nasa",
+  "img": "img/CH-126.jpg",
+  "img_credit": "Burbank cleans cabin air bacteria filters in the Node 3 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x597",
+  "bq": null
+ },
+ {
+  "id": "CH-127",
+  "name": "噪音无处躲",
+  "tag": "环境",
+  "block": "风机和泵 24 小时不停，安静本身需要被设计",
+  "kw": [
+   "噪音",
+   "24小时",
+   "安静"
+  ],
+  "twist": "把安静当成一种可售卖的资源",
+  "imgq": "noise measurement decibel meter cabin fan",
+  "src": "nasa",
+  "img": "img/CH-127.jpg",
+  "img_credit": "EC82-20536 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x705",
+  "bq": null
+ },
+ {
+  "id": "CH-128",
+  "name": "没有窗的房间",
+  "tag": "空间",
+  "block": "大多数舱室没有真实视野，会引发压抑和方向感丧失",
+  "kw": [
+   "无窗",
+   "压抑",
+   "替代"
+  ],
+  "twist": "用虚拟视野把「假窗」做成产品",
+  "imgq": "windowless room artificial light cabin",
+  "src": "nasa",
+  "img": "img/CH-128.jpg",
+  "img_credit": "Front view of bldg 30 which houses mission control / NASA",
+  "img_src": "NASA",
+  "img_size": "900x582",
+  "bq": null
+ },
+ {
+  "id": "CH-129",
+  "name": "空间极小",
+  "tag": "空间",
+  "block": "人均活动面积只有几平方米，走路都会撞到人",
+  "kw": [
+   "狭小",
+   "摩擦",
+   "共享"
+  ],
+  "twist": "让空间在时间上变形",
+  "imgq": "tiny room cramped small space",
+  "src": "nasa",
+  "img": "img/CH-129.jpg",
+  "img_credit": "Second Names Chip is Placed on InSight / NASA",
+  "img_src": "NASA",
+  "img_size": "900x720",
+  "bq": null
+ },
+ {
+  "id": "CH-130",
+  "name": "没有户外",
+  "tag": "空间",
+  "block": "「出去透透气」这件事完全不存在",
+  "kw": [
+   "户外",
+   "缺",
+   "闷"
+  ],
+  "twist": "造一种「在室内也算出门」的空间",
+  "imgq": "no outdoor view confined habitat",
+  "src": "nasa",
+  "img": "img/CH-130.jpg",
+  "img_credit": "Peregrine Rocket Motor Test at the Ames Outdoor Aerodynamic Research Facility (OARF). / NA",
+  "img_src": "NASA",
+  "img_size": "900x456",
+  "bq": null
+ },
+ {
+  "id": "CH-131",
+  "name": "隐私为零",
+  "tag": "空间",
+  "block": "睡觉、换衣、情绪崩溃都在别人几步之内",
+  "kw": [
+   "隐私",
+   "暴露",
+   "边界"
+  ],
+  "twist": "把「一个人待着」做成可预订的服务",
+  "imgq": "curtain partition privacy small cabin",
+  "src": "nasa",
+  "bq": "帘子 分隔 小房间",
+  "img": "img/CH-131.jpg",
+  "img_credit": "房间隔断帘分间卧室门帘2024新款 · jianghu.taobao.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "CH-132",
+  "name": "亲密受限",
+  "tag": "关系",
+  "block": "身体一碰就分开，任何亲密动作都需要固定装置",
+  "kw": [
+   "亲密",
+   "固定",
+   "笨拙"
+  ],
+  "twist": "把物理障碍变成专属的私密设计",
+  "imgq": "straps restraint couple bed",
+  "src": "nasa",
+  "img": "img/CH-132.jpg",
+  "img_credit": "International Space Station (ISS) / NASA",
+  "img_src": "NASA",
+  "img_size": "900x593",
+  "bq": null
+ },
+ {
+  "id": "CH-133",
+  "name": "声音全公开",
+  "tag": "隐私",
+  "block": "隔板很薄，争执、哭泣、打呼都会被听见",
+  "kw": [
+   "声音",
+   "泄露",
+   "尴尬"
+  ],
+  "twist": "用声学设计给人一层「声音的墙」",
+  "imgq": "thin wall panel sound insulation",
+  "src": "nasa",
+  "img": "img/CH-133.jpg",
+  "img_credit": "Earth Observation taken during the Expedition 37 mission / NASA",
+  "img_src": "NASA",
+  "img_size": "900x598",
+  "bq": null
+ },
+ {
+  "id": "CH-134",
+  "name": "团队无法分开",
+  "tag": "社交",
+  "block": "闹矛盾也没法走开，必须继续共用同一个空间",
+  "kw": [
+   "冲突",
+   "无法回避",
+   "忍"
+  ],
+  "twist": "设计「合法的分开方式」",
+  "imgq": "two people tense disagreement small room",
+  "src": "nasa",
+  "img": "img/CH-134.jpg",
+  "img_credit": "Thermal Vacuum Test Chamber A / NASA",
+  "img_src": "NASA",
+  "img_size": "900x1125",
+  "bq": null
+ },
+ {
+  "id": "CH-135",
+  "name": "陌生人的侵入感",
+  "tag": "社交",
+  "block": "高密度共享让陌生人进入你的每一段日常",
+  "kw": [
+   "陌生",
+   "共享",
+   "边界"
+  ],
+  "twist": "把社交设计成可选的、有门槛的",
+  "imgq": "crowded shared space people close",
+  "src": "nasa",
+  "img": "img/CH-135.jpg",
+  "img_credit": "KSC-2009-4165 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x585",
+  "bq": null
+ },
+ {
+  "id": "CH-136",
+  "name": "孤独放大",
+  "tag": "心理",
+  "block": "远离所有熟悉的人和场景，情绪没有缓冲带",
+  "kw": [
+   "孤独",
+   "放大",
+   "无缓冲"
+  ],
+  "twist": "把连接地球做成日常仪式",
+  "imgq": "astronaut alone looking window lonely",
+  "src": "nasa",
+  "img": "img/CH-136.jpg",
+  "img_credit": "KSC-80pc-0527 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x615",
+  "bq": null
+ },
+ {
+  "id": "CH-137",
+  "name": "思乡",
+  "tag": "心理",
+  "block": "一个气味、一段声音就能把人打回地球",
+  "kw": [
+   "乡愁",
+   "气味",
+   "记忆"
+  ],
+  "twist": "把地球的细节做成可调用的记忆包",
+  "imgq": "family photograph on wall cabin",
+  "src": "nasa",
+  "img": "img/CH-137.jpg",
+  "img_credit": "The Chroniclers Ceremony / NASA",
+  "img_src": "NASA",
+  "img_size": "900x599",
+  "bq": null
+ },
+ {
+  "id": "CH-138",
+  "name": "新鲜感消退",
+  "tag": "心理",
+  "block": "第三天开始，失重和星空都变成背景，剩下的是日常",
+  "kw": [
+   "麻木",
+   "习惯",
+   "平淡"
+  ],
+  "twist": "设计「第二次新鲜」的节奏",
+  "imgq": "novelty fading same view routine",
+  "src": "nasa",
+  "bq": "重复 日常 疲惫",
+  "img": "img/CH-138.jpg",
+  "img_credit": "你是否曾好奇,为何许多肝癌患者总显得疲惫不堪,仿佛连日常小事都力不 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1000x772"
+ },
+ {
+  "id": "CH-139",
+  "name": "幽闭恐惧",
+  "tag": "心理",
+  "block": "有人一进小舱就心慌，逃生通道看起来也太窄",
+  "kw": [
+   "幽闭",
+   "慌",
+   "通道"
+  ],
+  "twist": "用视野和声音把「小」讲成「深」",
+  "imgq": "narrow tunnel hatch claustrophobic",
+  "src": "nasa",
+  "img": "img/CH-139.jpg",
+  "img_credit": "Astronauts move through narrow space in tunnel adapter filled with transfer bag / NASA",
+  "img_src": "NASA",
+  "img_size": "884x1280",
+  "bq": null
+ },
+ {
+  "id": "CH-140",
+  "name": "安全感缺失",
+  "tag": "心理",
+  "block": "看不见地面、听得见风机、随时可能响警报",
+  "kw": [
+   "不安",
+   "警报",
+   "底噪"
+  ],
+  "twist": "把安全感做成可以感知的界面",
+  "imgq": "warning panel safety indicators cabin",
+  "src": "nasa",
+  "img": "img/CH-140.jpg",
+  "img_credit": "Completed SunRISE SmallSats Pictured Together / NASA",
+  "img_src": "NASA",
+  "img_size": "900x871",
+  "bq": null
+ },
+ {
+  "id": "CH-141",
+  "name": "昼夜错乱",
+  "tag": "生理",
+  "block": "90 分钟一圈的明暗循环让身体时钟彻底乱掉",
+  "kw": [
+   "节律",
+   "明暗",
+   "乱"
+  ],
+  "twist": "用光把「一天」重新造出来",
+  "imgq": "circadian rhythm lighting experiment cabin",
+  "src": "nasa",
+  "img": "img/CH-141.jpg",
+  "img_credit": "Parmitano in Japanese Experiment Module (JEM) / NASA",
+  "img_src": "NASA",
+  "img_size": "850x1280",
+  "bq": null
+ },
+ {
+  "id": "CH-142",
+  "name": "睡眠困难",
+  "tag": "生理",
+  "block": "没有重力压感，身体悬着，睡不实",
+  "kw": [
+   "悬",
+   "浅睡",
+   "束缚"
+  ],
+  "twist": "把「被包裹」做成睡眠产品",
+  "imgq": "astronaut sleeping bag restraint darkness",
+  "src": "nasa",
+  "img": "img/CH-142.jpg",
+  "img_credit": "Garan in sleeping bag in Columbus module / NASA",
+  "img_src": "NASA",
+  "img_size": "900x614",
+  "bq": null
+ },
+ {
+  "id": "CH-143",
+  "name": "肌肉流失",
+  "tag": "健康",
+  "block": "不用力就掉肌肉，两个月能掉掉一成以上",
+  "kw": [
+   "肌肉",
+   "流失",
+   "训练"
+  ],
+  "twist": "把康复训练做成游戏",
+  "imgq": "muscle atrophy research exercise",
+  "src": "nasa",
+  "img": "img/CH-143.jpg",
+  "img_credit": "iss065e257436",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "CH-144",
+  "name": "骨密度下降",
+  "tag": "健康",
+  "block": "每个月流失的骨量接近更年期一年的量",
+  "kw": [
+   "骨",
+   "不可逆",
+   "时间"
+  ],
+  "twist": "把「必须运动」变成一种被奖励的日常",
+  "imgq": "bone density scan medical",
+  "src": "nasa",
+  "img": "img/CH-144.jpg",
+  "img_credit": "ARC-1993-A93-0511-7 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x599",
+  "bq": null
+ },
+ {
+  "id": "CH-145",
+  "name": "体液上涌",
+  "tag": "健康",
+  "block": "脸肿、鼻塞、颅内压升高，长期可能影响视力",
+  "kw": [
+   "浮肿",
+   "视力",
+   "长期"
+  ],
+  "twist": "把身体的变化可视化，减少未知恐惧",
+  "imgq": "astronaut puffy face inverted body",
+  "src": "nasa",
+  "img": "img/CH-145.jpg",
+  "img_credit": "Spacelab / NASA",
+  "img_src": "NASA",
+  "img_size": "900x603",
+  "bq": null
+ },
+ {
+  "id": "CH-146",
+  "name": "前庭紊乱",
+  "tag": "健康",
+  "block": "耳石和视觉信息对不上，头晕、呕吐、方向感丧失",
+  "kw": [
+   "晕",
+   "呕吐",
+   "错位"
+  ],
+  "twist": "把适应过程做成一段可预期的旅程",
+  "imgq": "vestibular balance test spinning chair",
+  "src": "nasa",
+  "img": "img/CH-146.jpg",
+  "img_credit": "Spacelab / NASA",
+  "img_src": "NASA",
+  "img_size": "900x619",
+  "bq": null
+ },
+ {
+  "id": "CH-147",
+  "name": "免疫变化",
+  "tag": "健康",
+  "block": "免疫细胞活性改变，潜伏病毒可能被激活",
+  "kw": [
+   "免疫",
+   "病毒",
+   "隐患"
+  ],
+  "twist": "用环境设计替人补上免疫力",
+  "imgq": "immune cell laboratory research blood",
+  "src": "nasa",
+  "img": "img/CH-147.jpg",
+  "img_credit": "NASA astronauts Jessica Meir and Jack Hathaway work together to process stem cell samples",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "CH-148",
+  "name": "医疗能力有限",
+  "tag": "健康",
+  "block": "没有外科医生、没有血库，复杂处置只能靠远程指导",
+  "kw": [
+   "无医生",
+   "远程",
+   "极限"
+  ],
+  "twist": "把医疗做成「随时在线的手」",
+  "imgq": "telemedicine remote doctor screen",
+  "src": "nasa",
+  "bq": "远程医疗 会诊 屏幕",
+  "img": "img/CH-148.jpg",
+  "img_credit": "宁夏远程医疗会诊系统 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x777"
+ },
+ {
+  "id": "CH-149",
+  "name": "药物降解",
+  "tag": "健康",
+  "block": "辐射和温度让药效下降，保质期在轨道上缩短",
+  "kw": [
+   "药",
+   "失效",
+   "保质"
+  ],
+  "twist": "把药品管理做成可信任的系统",
+  "imgq": "pharmaceutical vials storage temperature",
+  "src": "nasa",
+  "img": "img/CH-149.jpg",
+  "img_credit": "iss065e094347 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x599",
+  "bq": null
+ },
+ {
+  "id": "CH-150",
+  "name": "撤离要等窗口",
+  "tag": "安全",
+  "block": "真出事也要等返回窗口和着陆场，几小时到几天",
+  "kw": [
+   "撤离",
+   "等",
+   "窗口"
+  ],
+  "twist": "把「随时能走」做成心理保障",
+  "imgq": "crew capsule emergency return window",
+  "src": "nasa",
+  "img": "img/CH-150.jpg",
+  "img_credit": "Underway Recovery Test 7 (URT-7) - Day 5 Activities - Morning / NASA",
+  "img_src": "NASA",
+  "img_size": "853x1280",
+  "bq": null
+ },
+ {
+  "id": "CH-151",
+  "name": "通信延迟",
+  "tag": "通信",
+  "block": "地月之间一来一回 2.6 秒，视频通话永远卡半句",
+  "kw": [
+   "延迟",
+   "对话",
+   "断裂"
+  ],
+  "twist": "把等待变成一种有节奏的交流格式",
+  "imgq": "communication delay screen waiting",
+  "src": "nasa",
+  "img": "img/CH-151.jpg",
+  "img_credit": "NASA's Psyche: Picking up Launch Prep for 2023 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x599",
+  "bq": null
+ },
+ {
+  "id": "CH-152",
+  "name": "带宽有限",
+  "tag": "通信",
+  "block": "高清直播要排队压缩，家人看到的永远是几分钟前的你",
+  "kw": [
+   "带宽",
+   "压缩",
+   "滞后"
+  ],
+  "twist": "用低带宽做出更慢、更珍贵的内容",
+  "imgq": "low bandwidth video transmission grainy",
+  "src": "nasa",
+  "bq": "视频 卡顿 马赛克",
+  "img": "img/CH-152.jpg",
+  "img_credit": "【画质修复】模糊视频有马赛克还卡顿? · www.bilibili.com",
+  "img_src": "web",
+  "img_size": "1100x618"
+ },
+ {
+  "id": "CH-153",
+  "name": "看不到地球的地方",
+  "tag": "通信",
+  "block": "月球背面和坑壁内侧完全没有直视线",
+  "kw": [
+   "遮挡",
+   "失联",
+   "中继"
+  ],
+  "twist": "把「失联」设计成一段被安排的静默",
+  "imgq": "moon far side no signal terrain",
+  "src": "nasa",
+  "img": "img/CH-153.jpg",
+  "img_credit": "Across the Moon’s Near Side and Far Side -- art002e012216 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x599",
+  "bq": null
+ },
+ {
+  "id": "CH-154",
+  "name": "信号被遮挡就断",
+  "tag": "通信",
+  "block": "金属结构和身体一动就可能挡住链路",
+  "kw": [
+   "遮挡",
+   "不稳",
+   "移动"
+  ],
+  "twist": "把连接做成会跟着人走的",
+  "imgq": "antenna dish tracking satellite",
+  "src": "nasa",
+  "img": "img/CH-154.jpg",
+  "img_credit": "ARC-1972-A72-1280 / NASA",
+  "img_src": "NASA",
+  "img_size": "853x1280",
+  "bq": null
+ },
+ {
+  "id": "CH-155",
+  "name": "发射窗口不由人",
+  "tag": "运营",
+  "block": "什么时候能走、能回，都由轨道力学决定",
+  "kw": [
+   "窗口",
+   "被动",
+   "时刻表"
+  ],
+  "twist": "把「等窗口」做成旅行的一部分",
+  "imgq": "launch window countdown clock",
+  "src": "nasa",
+  "img": "img/CH-155.jpg",
+  "img_credit": "KSC-2011-7968",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "CH-156",
+  "name": "行程无法改签",
+  "tag": "运营",
+  "block": "订了就很难改，天气、故障、轨道都可能让计划作废",
+  "kw": [
+   "不可改",
+   "风险",
+   "硬约束"
+  ],
+  "twist": "把「不可撤销」变成承诺感",
+  "imgq": "weather radar launch scrub",
+  "src": "nasa",
+  "img": "img/CH-156.jpg",
+  "img_credit": "STS-128 Firing Room",
+  "img_src": "NASA",
+  "img_size": "900x667",
+  "bq": null
+ },
+ {
+  "id": "CH-157",
+  "name": "行李重量严苛",
+  "tag": "运营",
+  "block": "每公斤都要花钱，带什么是一次严格的取舍",
+  "kw": [
+   "重量",
+   "取舍",
+   "贵"
+  ],
+  "twist": "把「少带」变成一种品味主张",
+  "imgq": "cargo weight scale payload",
+  "src": "nasa",
+  "img": "img/CH-157.jpg",
+  "img_credit": "KSC-08pd3296",
+  "img_src": "NASA",
+  "img_size": "900x600",
+  "bq": null
+ },
+ {
+  "id": "CH-158",
+  "name": "票价极高",
+  "tag": "经济",
+  "block": "一次旅程的价格是普通人多年的收入",
+  "kw": [
+   "贵",
+   "门槛",
+   "稀缺"
+  ],
+  "twist": "把稀有变成一种可以被分享的体验",
+  "imgq": "expensive ticket price concept",
+  "src": "nasa",
+  "bq": "机票 价格 昂贵",
+  "img": "img/CH-158.jpg",
+  "img_credit": "东航南航推\"买贵退差\",能终结你的机票价格焦虑吗? · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1000x728"
+ },
+ {
+  "id": "CH-159",
+  "name": "运营成本高",
+  "tag": "经济",
+  "block": "每一度电、每一升水都要算进成本",
+  "kw": [
+   "成本",
+   "精算",
+   "压力"
+  ],
+  "twist": "让旅客看见成本，从而珍惜资源",
+  "imgq": "cost accounting resources spreadsheet",
+  "src": "nasa",
+  "img": "img/CH-159.jpg",
+  "img_credit": "Microgravity / NASA",
+  "img_src": "NASA",
+  "img_size": "900x1210",
+  "bq": null
+ },
+ {
+  "id": "CH-160",
+  "name": "没有淡季旺季",
+  "tag": "经济",
+  "block": "供给是固定的几个舱位，价格几乎不随季节波动",
+  "kw": [
+   "供给",
+   "固定",
+   "定价"
+  ],
+  "twist": "用「不可再生的一次」定价",
+  "imgq": "fixed seats cabin small capacity",
+  "src": "nasa",
+  "img": "img/CH-160.jpg",
+  "img_credit": "KSC-08pd3441 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x601",
+  "bq": null
+ },
+ {
+  "id": "CH-161",
+  "name": "载客量极小",
+  "tag": "运营",
+  "block": "一次只能带几个人，服务无法靠规模摊薄",
+  "kw": [
+   "小规模",
+   "人均",
+   "重服务"
+  ],
+  "twist": "把「人少」做成极致的私密",
+  "imgq": "small crew cabin few seats",
+  "src": "nasa",
+  "img": "img/CH-161.jpg",
+  "img_credit": "Scott and Doi conduct tool evaluations during second EVA of STS-87 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x593",
+  "bq": null
+ },
+ {
+  "id": "CH-162",
+  "name": "人员配比高",
+  "tag": "运营",
+  "block": "一位乘员要同时是医生、工程师、服务员和心理辅导员",
+  "kw": [
+   "多角色",
+   "乘员",
+   "全能"
+  ],
+  "twist": "把服务者做成故事的一部分",
+  "imgq": "crew multitasking engineer medic",
+  "src": "nasa",
+  "bq": "医生 忙碌 值班",
+  "img": "img/CH-162.jpg",
+  "img_credit": "全国流感正处于\"快速上升\"期,杭州两位女医生忙碌且日常的一天_潘厦厦 · www.sohu.com",
+  "img_src": "web",
+  "img_size": "1100x825"
+ },
+ {
+  "id": "CH-163",
+  "name": "培训周期长",
+  "tag": "运营",
+  "block": "旅客要提前数月训练，临时起意根本无法成行",
+  "kw": [
+   "训练",
+   "准备",
+   "漫长"
+  ],
+  "twist": "把训练本身做成旅程的前半段",
+  "imgq": "astronaut training simulator long",
+  "src": "nasa",
+  "img": "img/CH-163.jpg",
+  "img_credit": "Cake cutting celebration with Expedition 1 crew in Building 5",
+  "img_src": "NASA",
+  "img_size": "900x899",
+  "bq": null
+ },
+ {
+  "id": "CH-164",
+  "name": "身体筛选严格",
+  "tag": "运营",
+  "block": "心肺、前庭、骨密度不达标就不能上",
+  "kw": [
+   "筛选",
+   "拒绝",
+   "残酷"
+  ],
+  "twist": "把「不适合」变成诚实的陪伴",
+  "imgq": "medical screening physical exam astronaut",
+  "src": "nasa",
+  "bq": "体检 筛查",
+  "img": "img/CH-164.jpg",
+  "img_credit": "都昌县中医院开展学生健康体检筛查-地市动态-经济晚报网 · www.cnjjwb.com",
+  "img_src": "web",
+  "img_size": "1100x672"
+ },
+ {
+  "id": "CH-165",
+  "name": "保险与责任",
+  "tag": "运营",
+  "block": "风险高、条款复杂，谁为意外负责很难说清",
+  "kw": [
+   "风险",
+   "条款",
+   "责任"
+  ],
+  "twist": "用透明换取信任",
+  "imgq": "insurance contract documents signing",
+  "src": "nasa",
+  "bq": "保险合同 签署",
+  "img": "img/CH-165.jpg",
+  "img_credit": "女人双手正指着排队需要签名的男人和签保险合同的男人. · www.veer.com",
+  "img_src": "web",
+  "img_size": "1100x733"
+ },
+ {
+  "id": "CH-166",
+  "name": "法律归属不明",
+  "tag": "运营",
+  "block": "在轨期间适用哪国法律、婚姻是否有效都还在讨论",
+  "kw": [
+   "法律",
+   "归属",
+   "空白"
+  ],
+  "twist": "把制度的空白变成参与制定",
+  "imgq": "law books legal documents",
+  "src": "nasa",
+  "bq": "法律 文书 天平",
+  "img": "img/CH-166.jpg",
+  "img_credit": "上万的衣服被88岁的领居卖了9块钱,法律的天平给出了正义.2025年4月15 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x873"
+ },
+ {
+  "id": "CH-167",
+  "name": "垃圾带回地球",
+  "tag": "资源",
+  "block": "不能往太空扔，所有废弃物都要装回来",
+  "kw": [
+   "带回",
+   "配额",
+   "责任"
+  ],
+  "twist": "让旅客为自己的垃圾负责",
+  "imgq": "waste bags return cargo",
+  "src": "nasa",
+  "img": "img/CH-167.jpg",
+  "img_credit": "Microgravity / NASA",
+  "img_src": "NASA",
+  "img_size": "900x1027",
+  "bq": null
+ },
+ {
+  "id": "CH-168",
+  "name": "轨道位置有限",
+  "tag": "运营",
+  "block": "好轨道和好频段都被占了，新进入者要排队",
+  "kw": [
+   "轨道",
+   "稀缺",
+   "排队"
+  ],
+  "twist": "把「位置」讲成一种身份",
+  "imgq": "satellite orbits around earth many",
+  "src": "nasa",
+  "img": "img/CH-168.jpg",
+  "img_credit": "Space Science",
+  "img_src": "NASA",
+  "img_size": "559x900",
+  "bq": null
+ },
+ {
+  "id": "CH-169",
+  "name": "与货运争资源",
+  "tag": "运营",
+  "block": "同一个舱位既能送人也能送货，人越贵货越少",
+  "kw": [
+   "争抢",
+   "货运",
+   "优先级"
+  ],
+  "twist": "把补给变成需要共同守护的公共品",
+  "imgq": "cargo and crew vehicle comparison",
+  "src": "nasa",
+  "img": "img/CH-169.jpg",
+  "img_credit": "Advanced Concept / NASA",
+  "img_src": "NASA",
+  "img_size": "900x687",
+  "bq": null
+ },
+ {
+  "id": "CH-170",
+  "name": "维修靠自救",
+  "tag": "运营",
+  "block": "坏了不能叫师傅，只能自己拆、打印零件、临时补",
+  "kw": [
+   "维修",
+   "自救",
+   "手工"
+  ],
+  "twist": "把「一起修好」做成参与式体验",
+  "imgq": "crew repairing equipment tools station",
+  "src": "nasa",
+  "img": "img/CH-170.jpg",
+  "img_credit": "KSC-05pd-0474",
+  "img_src": "NASA",
+  "img_size": "900x649",
+  "bq": null
+ },
+ {
+  "id": "CH-171",
+  "name": "设备老化快",
+  "tag": "运营",
+  "block": "辐射、温差、振动让密封圈和电子件比地面老得快",
+  "kw": [
+   "老化",
+   "寿命",
+   "更换"
+  ],
+  "twist": "把「保养」做成可见的日常",
+  "imgq": "worn seal ring aged hardware",
+  "src": "nasa",
+  "img": "img/CH-171.jpg",
+  "img_credit": "A Map of Perseverance's Samples / NASA",
+  "img_src": "NASA",
+  "img_size": "900x505",
+  "bq": null
+ },
+ {
+  "id": "CH-172",
+  "name": "清洁工作量巨大",
+  "tag": "运营",
+  "block": "灰尘、毛发、水渍会到处飘着附着，清洁是每天的主要劳动",
+  "kw": [
+   "清洁",
+   "劳动",
+   "每日"
+  ],
+  "twist": "把清洁变成一种共同参与的仪式",
+  "imgq": "cleaning surfaces wiping station",
+  "src": "nasa",
+  "img": "img/CH-172.jpg",
+  "img_credit": "NASA Rocket Liquid Oxygen Tank Moves to Next Phase of Production / NASA",
+  "img_src": "NASA",
+  "img_size": "900x599",
+  "bq": null
+ },
+ {
+  "id": "CH-173",
+  "name": "食物储存空间",
+  "tag": "资源",
+  "block": "没有冰箱余量，食物要按天数精确配给",
+  "kw": [
+   "储存",
+   "配给",
+   "计天"
+  ],
+  "twist": "把配给做成一档「今日供应」",
+  "imgq": "food storage racks supplies",
+  "src": "nasa",
+  "img": "img/CH-173.jpg",
+  "img_credit": "Skylab / NASA",
+  "img_src": "NASA",
+  "img_size": "900x717",
+  "bq": null
+ },
+ {
+  "id": "CH-174",
+  "name": "厨房几乎不存在",
+  "tag": "日常",
+  "block": "没有火、没有抽油烟、没有水槽，做饭这件事要重新定义",
+  "kw": [
+   "无厨房",
+   "重构",
+   "火"
+  ],
+  "twist": "把「没有厨房」变成新的烹饪方式",
+  "imgq": "galley kitchen module no stove",
+  "src": "nasa",
+  "img": "img/CH-174.jpg",
+  "img_credit": "iss060e060255 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x599",
+  "bq": null
+ },
+ {
+  "id": "CH-175",
+  "name": "餐具会飞",
+  "tag": "日常",
+  "block": "刀叉碗碟必须被吸住或卡住，否则全舱追",
+  "kw": [
+   "餐具",
+   "吸附",
+   "秩序"
+  ],
+  "twist": "让餐具本身成为一种设计语言",
+  "imgq": "utensils velcro attached tray",
+  "src": "nasa",
+  "bq": "餐具 托盘 固定",
+  "img": "img/CH-175.jpg",
+  "img_credit": "不锈钢加厚扇形托盘餐具托盘自助餐搁盘勺子筷子面包夹子搁盘搁碟 · pcdetail.taobao.com",
+  "img_src": "web",
+  "img_size": "500x572"
+ },
+ {
+  "id": "CH-176",
+  "name": "桌面无意义",
+  "tag": "日常",
+  "block": "东西不会停在桌上，所有平面都要变成有围挡的容器",
+  "kw": [
+   "平面",
+   "围挡",
+   "改造"
+  ],
+  "twist": "重新发明「桌子」",
+  "imgq": "table surface lip containment",
+  "src": "nasa",
+  "img": "img/CH-176.jpg",
+  "img_credit": "Tilt-Table Testing for Curiosity Robotic Arm / NASA",
+  "img_src": "NASA",
+  "img_size": "900x605",
+  "bq": null
+ },
+ {
+  "id": "CH-177",
+  "name": "门与把手",
+  "tag": "空间",
+  "block": "推门会把自己推走，所有开合都要改成拉或转",
+  "kw": [
+   "门",
+   "反作用",
+   "改"
+  ],
+  "twist": "把开关门做成一次借力动作",
+  "imgq": "hatch handle pull door spacecraft",
+  "src": "nasa",
+  "img": "img/CH-177.jpg",
+  "img_credit": "Expedition 73 crewmates pose for a playful portrait through a hatch thermal cover  / NASA",
+  "img_src": "NASA",
+  "img_size": "900x599",
+  "bq": null
+ },
+ {
+  "id": "CH-178",
+  "name": "楼梯失效",
+  "tag": "空间",
+  "block": "垂直移动只能靠扶手、拉绳和推蹬",
+  "kw": [
+   "移动",
+   "攀",
+   "借力"
+  ],
+  "twist": "把移动路线设计成一段身体经验",
+  "imgq": "handrail climbing module weightless",
+  "src": "nasa",
+  "bq": "扶手 攀爬 狭窄",
+  "img": "img/CH-178.jpg",
+  "img_credit": "4,扶梯扶手的防攀爬翻越装置②.5,扶梯扶手的防攀爬翻越装置③. · www.brtddianti.com",
+  "img_src": "web",
+  "img_size": "1100x757"
+ },
+ {
+  "id": "CH-179",
+  "name": "家具要固定",
+  "tag": "空间",
+  "block": "所有东西都要么固定、要么可收，不能被「放」",
+  "kw": [
+   "固定",
+   "收纳",
+   "弹性"
+  ],
+  "twist": "让家具适应身体而不是相反",
+  "imgq": "furniture fixed floor bolts",
+  "src": "nasa",
+  "bq": "家具 固定 螺栓",
+  "img": "img/CH-179.jpg",
+  "img_credit": "护童椅子底座螺丝2个学习椅底部螺丝通用护童椅子配件-阿里巴巴 · detail.1688.com",
+  "img_src": "web",
+  "img_size": "1100x1100"
+ },
+ {
+  "id": "CH-180",
+  "name": "照明没有方向",
+  "tag": "环境",
+  "block": "顶灯不再意味着上方，光要重新设计成包裹式的",
+  "kw": [
+   "光",
+   "方向",
+   "包裹"
+  ],
+  "twist": "用光造出「上」的错觉",
+  "imgq": "light panels ceiling interior cabin",
+  "src": "nasa",
+  "img": "img/CH-180.jpg",
+  "img_credit": "Lunar Challenge Winner Tests Technology in NASA Thermal Vacuum Chamber / NASA",
+  "img_src": "NASA",
+  "img_size": "853x1280",
+  "bq": null
+ },
+ {
+  "id": "CH-181",
+  "name": "地面感缺失",
+  "tag": "环境",
+  "block": "脚下没有承重反馈，人容易失去空间参照",
+  "kw": [
+   "脚感",
+   "参照",
+   "虚"
+  ],
+  "twist": "造一种「可以踩」的界面",
+  "imgq": "feet bare floor surface texture",
+  "src": "nasa",
+  "img": "img/CH-181.jpg",
+  "img_credit": "Apollo 12 Mission image - Lunar surface near lunar module  / NASA",
+  "img_src": "NASA",
+  "img_size": "900x877",
+  "bq": null
+ },
+ {
+  "id": "CH-182",
+  "name": "时间感消失",
+  "tag": "心理",
+  "block": "没有昼夜、没有通勤、没有周末，日历失去意义",
+  "kw": [
+   "时间",
+   "失序",
+   "日历"
+  ],
+  "twist": "用仪式重建时间的刻度",
+  "imgq": "clock calendar time concept",
+  "src": "nasa",
+  "bq": "时钟 时间",
+  "img": "img/CH-182.jpg",
+  "img_credit": "时钟时光匆匆时间流逝感慨文艺配图空境视频 · 588ku.com",
+  "img_src": "web",
+  "img_size": "1100x618"
+ },
+ {
+  "id": "CH-183",
+  "name": "仪式无处安放",
+  "tag": "心理",
+  "block": "宗教、纪念、告别都需要方向和边界，这里都没有",
+  "kw": [
+   "仪式",
+   "边界",
+   "缺"
+  ],
+  "twist": "设计一个可被任意定义的小空间",
+  "imgq": "small alcove candle ritual space",
+  "src": "nasa",
+  "img": "img/CH-183.jpg",
+  "img_credit": "Warm-Season Flows in Cold-Season Ravines / NASA",
+  "img_src": "NASA",
+  "img_size": "900x562",
+  "bq": null
+ },
+ {
+  "id": "CH-184",
+  "name": "生育与家庭",
+  "tag": "伦理",
+  "block": "长期居住涉及怀孕、育儿、儿童发育，全部缺乏数据",
+  "kw": [
+   "生育",
+   "未知",
+   "伦理"
+  ],
+  "twist": "把「不敢」变成诚实讨论的起点",
+  "imgq": "family with child future habitat concept",
+  "src": "nasa",
+  "img": "img/CH-184.jpg",
+  "img_credit": "2012 Holocaust Days of Remembrance / NASA",
+  "img_src": "NASA",
+  "img_size": "900x598",
+  "bq": null
+ },
+ {
+  "id": "CH-185",
+  "name": "死亡处理",
+  "tag": "伦理",
+  "block": "真有人在轨去世，遗体与仪式如何处理没有惯例",
+  "kw": [
+   "死亡",
+   "惯例",
+   "尊严"
+  ],
+  "twist": "把告别设计得有尊严",
+  "imgq": "memorial flowers quiet",
+  "src": "nasa",
+  "img": "img/CH-185.jpg",
+  "img_credit": "KENNEDY SPACE CENTER, FLA. - Roses and other flowers ring the base of the Astronaut Memori",
+  "img_src": "NASA",
+  "img_size": "900x626",
+  "bq": null
+ },
+ {
+  "id": "CH-186",
+  "name": "心理筛查难",
+  "tag": "心理",
+  "block": "地面测试测不出真实长期反应，有人三个月后才崩",
+  "kw": [
+   "筛查",
+   "延迟",
+   "崩"
+  ],
+  "twist": "把支持做成随时的而不是筛查式的",
+  "imgq": "psychological support counseling session",
+  "src": "nasa",
+  "bq": "心理咨询 谈话",
+  "img": "img/CH-186.jpg",
+  "img_credit": "谈话能治愈?揭秘心理咨询的神奇力量  心情低落,压力爆表时,一场谈话 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1470"
+ },
+ {
+  "id": "CH-187",
+  "name": "团队角色固化",
+  "tag": "社交",
+  "block": "谁做饭谁打扫很快固定下来，久了变成怨气",
+  "kw": [
+   "分工",
+   "固化",
+   "怨"
+  ],
+  "twist": "把分工做成轮换的、可见的",
+  "imgq": "chores duty roster kitchen cleaning",
+  "src": "nasa",
+  "img": "img/CH-187.jpg",
+  "img_credit": "STS-103 crewmembers at the NBL / NASA",
+  "img_src": "NASA",
+  "img_size": "825x1280",
+  "bq": null
+ },
+ {
+  "id": "CH-188",
+  "name": "等级感",
+  "tag": "社交",
+  "block": "乘员与旅客、专业与业余的界线在小空间里被放大",
+  "kw": [
+   "层级",
+   "距离",
+   "微妙"
+  ],
+  "twist": "用共同劳动抹平等级",
+  "imgq": "crew hierarchy ranks briefing",
+  "src": "nasa",
+  "bq": "军衔 队列 等级",
+  "img": "img/CH-188.jpg",
+  "img_credit": "中国军衔制度是中国人民解放军实行的一种军事等级制度,旨在区分军人 · mbd.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x1225"
+ },
+ {
+  "id": "CH-189",
+  "name": "孩子的不可控",
+  "tag": "家庭",
+  "block": "儿童不会遵守固定和排队，一切安全设计都要重做",
+  "kw": [
+   "儿童",
+   "失控",
+   "安全"
+  ],
+  "twist": "把孩子当成设计的主角而不是例外",
+  "imgq": "child playing dangerous equipment",
+  "src": "nasa",
+  "img": "img/CH-189.jpg",
+  "img_credit": "Swedish Delegation Visits NASA Goddard / NASA",
+  "img_src": "NASA",
+  "img_size": "900x647",
+  "bq": null
+ },
+ {
+  "id": "CH-190",
+  "name": "宠物的不可控",
+  "tag": "家庭",
+  "block": "动物会躲进设备夹层、会掉毛、会抓伤密封件",
+  "kw": [
+   "宠物",
+   "藏",
+   "毛"
+  ],
+  "twist": "为动物设计一套可追踪的动线",
+  "imgq": "cat hiding inside equipment compartment",
+  "src": "nasa",
+  "bq": "猫 钻进 设备",
+  "img": "img/CH-190.jpg",
+  "img_credit": "小猫钻进衣服堆就会成为汉堡猫,我的咪也太可爱了吧啊啊啊啊啊啊 - 抖 · www.douyin.com",
+  "img_src": "web",
+  "img_size": "1000x749"
+ },
+ {
+  "id": "CH-191",
+  "name": "拍照总是同款",
+  "tag": "体验",
+  "block": "每个人拍出的照片都一样，舷窗、地球、剪影",
+  "kw": [
+   "同质",
+   "网红",
+   "重复"
+  ],
+  "twist": "给人一套只属于他自己的取景方式",
+  "imgq": "astronaut photographing window tourist",
+  "src": "nasa",
+  "img": "img/CH-191.jpg",
+  "img_credit": "JAXA astronaut Kimiya Yui points a camera out a cupola window and photographs station hard",
+  "img_src": "NASA",
+  "img_size": "900x599",
+  "bq": null
+ },
+ {
+  "id": "CH-192",
+  "name": "美的疲劳",
+  "tag": "体验",
+  "block": "震撼看十次就变成壁纸，情绪曲线迅速下滑",
+  "kw": [
+   "疲劳",
+   "壁纸",
+   "落差"
+  ],
+  "twist": "设计「美的节奏」而不是一直美",
+  "imgq": "earth wallpaper view from orbit",
+  "src": "nasa",
+  "img": "img/CH-192.jpg",
+  "img_credit": "Most Amazing High Definition Image of Earth - Blue Marble 2012 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x900",
+  "bq": null
+ },
+ {
+  "id": "CH-193",
+  "name": "旅程太短",
+  "tag": "体验",
+  "block": "三天里要适应两天，真正舒服的只有最后半天",
+  "kw": [
+   "短",
+   "适应",
+   "不够"
+  ],
+  "twist": "把适应期本身做成内容",
+  "imgq": "short trip timeline calendar",
+  "src": "nasa",
+  "img": "img/CH-193.jpg",
+  "img_credit": "A James Webb Space Telescope Mirror Takes a Short Trip / NASA",
+  "img_src": "NASA",
+  "img_size": "900x900",
+  "bq": null
+ },
+ {
+  "id": "CH-194",
+  "name": "回程失落",
+  "tag": "心理",
+  "block": "回到地球后的一切都显得慢、重、无聊",
+  "kw": [
+   "落差",
+   "重",
+   "失落"
+  ],
+  "twist": "设计一段「带回地球」的延续",
+  "imgq": "returning to normal life tired traveler",
+  "src": "nasa",
+  "img": "img/CH-194.jpg",
+  "img_credit": "STS-93 crew return at Ellington Field / NASA",
+  "img_src": "NASA",
+  "img_size": "900x388",
+  "bq": null
+ },
+ {
+  "id": "CH-195",
+  "name": "与地面生活脱节",
+  "tag": "心理",
+  "block": "离开一个月，回去发现工作、朋友、新闻都变了",
+  "kw": [
+   "脱节",
+   "时差",
+   "陌生"
+  ],
+  "twist": "把「重新接入」做成有陪伴的过程",
+  "imgq": "reconnecting friends after long time",
+  "src": "nasa",
+  "img": "img/CH-195.jpg",
+  "img_credit": "\"St. Patrick's Aurora\" / NASA",
+  "img_src": "NASA",
+  "img_size": "854x1280",
+  "bq": null
+ },
+ {
+  "id": "CH-196",
+  "name": "不可逆的身体变化",
+  "tag": "健康",
+  "block": "有些改变回来也恢复不了，旅客未必想清楚了",
+  "kw": [
+   "不可逆",
+   "代价",
+   "知情"
+  ],
+  "twist": "把代价说清反而增加信任",
+  "imgq": "medical scan irreversible change",
+  "src": "nasa",
+  "img": "img/CH-196.jpg",
+  "img_credit": "1132912601 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x503",
+  "bq": null
+ },
+ {
+  "id": "CH-197",
+  "name": "孤独的乘员",
+  "tag": "心理",
+  "block": "服务者要照顾所有人，却没人照顾他自己",
+  "kw": [
+   "照顾者",
+   "无人照顾",
+   "倦怠"
+  ],
+  "twist": "为服务者设计被照顾的时刻",
+  "imgq": "caregiver tired alone resting",
+  "src": "nasa",
+  "bq": "独处 疲惫",
+  "img": "img/CH-197.jpg",
+  "img_credit": "明明没有体力消耗,却浑身疲惫,情绪低落,不愿交流,只想独处 · baijiahao.baidu.com",
+  "img_src": "web",
+  "img_size": "1100x733"
+ },
+ {
+  "id": "CH-198",
+  "name": "一切都要提前想",
+  "tag": "运营",
+  "block": "临时需求无法满足，所有细节必须在数月前确定",
+  "kw": [
+   "计划",
+   "弹性",
+   "零意外"
+  ],
+  "twist": "把「提前」做成一种被托付的安心",
+  "imgq": "planning checklist schedule detailed",
+  "src": "nasa",
+  "img": "img/CH-198.jpg",
+  "img_credit": "Cmdr Halsell on the forward flight deck / NASA",
+  "img_src": "NASA",
+  "img_size": "900x589",
+  "bq": null
+ },
+ {
+  "id": "CH-199",
+  "name": "意外没有剧本",
+  "tag": "安全",
+  "block": "真正的意外总是没被演练过的那一种",
+  "kw": [
+   "意外",
+   "无剧本",
+   "应变"
+  ],
+  "twist": "用人和流程的弹性替代完美预案",
+  "imgq": "unexpected emergency unexpected situation",
+  "src": "nasa",
+  "bq": "突发事件 应急 现场",
+  "img": "img/CH-199.jpg",
+  "img_credit": "多措并举,组织师生开展突发事件应急安全演练-红河学院保卫处 · wzbwc.uoh.edu.cn",
+  "img_src": "web",
+  "img_size": "1100x825"
+ },
+ {
+  "id": "CH-200",
+  "name": "一切都不可撤回",
+  "tag": "心理",
+  "block": "上了天就回不去，任何决定都带着不可逆的重量",
+  "kw": [
+   "不可撤",
+   "重量",
+   "单向"
+  ],
+  "twist": "把单向变成一种「值得」的浓度",
+  "imgq": "one way door closed final",
+  "src": "nasa",
+  "img": "img/CH-200.jpg",
+  "img_credit": "KSC-2011-5532 / NASA",
+  "img_src": "NASA",
+  "img_size": "900x599",
+  "bq": null
+ }
+]
