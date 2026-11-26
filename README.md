@@ -13,4 +13,4 @@
 - `corpus.js` — 与 `data.js` / `spice.js` 字段一致的四个数组，可直接合并
 - `img/` — 400 张配图，来源与尺寸记录在每条数据的 `img_credit` / `img_size`
 
-图片：IE / SC / CH 以 NASA Image and Video Library（公有领域）为主；HT 为公开网络图片检索结果，仅作脑暴参考，对外发布请替换为已授权图片。
+图片：来自花瓣、ArtStation、NASA Image Library，来源记录在 `img_src` / `img_credit` / `img_url`。花瓣与 ArtStation 图版权归原作者，仅作内部脑暴参考，对外发布请替换为已授权图片。

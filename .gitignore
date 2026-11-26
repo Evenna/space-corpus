@@ -2,3 +2,17 @@
 raw/
 *.py
 _tmp_*
+__pycache__/
+pool/
+*_pick*.json
+assign_*.json
+_*
+ul/
+as_thumb/
+_as/
+*.txt
+full_qc.md
+pool_qc.json
+as_*.json
+as2_*.json
+refind_pick.json
